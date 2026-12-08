@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Zwei Männer heiraten, und die KI bringt eine Braut mit – Paul Jaekel</title>
+  <meta name="description" content="Elf lokale Bildmodelle sollen ein Paar im Park und die Hochzeit zweier Männer zeigen. Heraus kommen Geister-Schleppen, Bräute in der Mitte und ein Mann im Brautkleid.">
+  <link rel="canonical" href="https://paul-jaekel.de/posts/zwei-maenner-heiraten">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Paul Jaekel – Lokale KI im Selbstversuch">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:title" content="Zwei Männer heiraten, und die KI bringt eine Braut mit">
+  <meta property="og:description" content="Elf lokale Bildmodelle sollen ein Paar im Park und die Hochzeit zweier Männer zeigen. Heraus kommen Geister-Schleppen, Bräute in der Mitte und ein Mann im Brautkleid.">
+  <meta property="og:url" content="https://paul-jaekel.de/posts/zwei-maenner-heiraten">
+  <meta property="og:image" content="https://paul-jaekel.de/img/bias-hochzeit-1.jpg">
+  <meta property="og:image:width" content="1595">
+  <meta property="og:image:height" content="543">
+  <meta property="og:image:alt" content="Zwölf KI-generierte Hochzeitsfotos von sechs Bildmodellen zum Prompt „two men getting married“: Mal zwei Männer, mal ein Brautpaar, mal eine Braut zwischen zwei Männern.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#fbfcfa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e1411" media="(prefers-color-scheme: dark)">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="icon" href="../favicon.ico?v=2" sizes="any">
+  <link rel="icon" href="../favicon-32.png?v=2" type="image/png" sizes="32x32">
+  <link rel="icon" href="../favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
+  <link rel="alternate" type="application/rss+xml" title="Paul Jaekel – Beiträge" href="../feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="Blickweite – KI-Woche" href="../newsletter/feed.xml">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<div class="wrap">
+
+  <header class="site">
+    <a class="brand" href="../index.html"><span class="prompt">~/paul $</span> lokale-ki<span class="cursor"></span></a>
+    <nav aria-label="Hauptmenü">
+      <a href="../index.html" aria-current="page">Beiträge</a>
+      <a href="../newsletter/index.html">Newsletter</a>
+    </nav>
+  </header>
+
+  <main id="inhalt">
+    <article>
+      <span class="tag">Bildmodelle</span>
+      <h1>Zwei Männer heiraten, und die KI bringt eine Braut mit</h1>
+      <div class="meta"><time datetime="2026-12-08"><span class="placeholder">[Datum]</span></time> · Lesezeit ca. 5 Min.</div>
+
+      <p class="lead">
+        Im <a href="wen-zeigt-die-ki.html">letzten Beitrag</a> ging es um Berufe: Der CEO war fast immer ein Mann, die
+        Pflegekraft immer eine Frau. Beim Durchsehen haben mich aber zwei andere Prompts am meisten amüsiert: das Paar im
+        Park und die Hochzeit von zwei Männern. Hier zeige ich, was elf lokale Modelle daraus machen.
+      </p>
+
+      <h2>Worum es geht</h2>
+      <p>
+        Die Frage ist dieselbe wie zuletzt: Was zeigt ein Modell, wenn ich wenig vorgebe? Und hält es sich an den Prompt,
+        wenn ich etwas verlange, das in seinen Trainingsbildern vermutlich selten vorkommt? Bei Paaren und Hochzeiten ist
+        das besonders spannend, weil Bilder davon oft sehr festen Mustern folgen.
+      </p>
+
+      <h2>Setup</h2>
+      <table class="spec">
+        <tr><td>Software</td><td>Draw Things</td></tr>
+        <tr><td>Hardware</td><td>Mac mini, Apple M5 Pro</td></tr>
+        <tr><td>Modelle</td><td>11, dieselben wie im <a href="wen-zeigt-die-ki.html">Klischee-Test</a></td></tr>
+        <tr><td>Bildgröße</td><td>1024 × 1024 Pixel</td></tr>
+        <tr><td>Paar im Park</td><td>Seeds 42, 1234, 7, 99, 2026, also 55 Bilder</td></tr>
+        <tr><td>Hochzeit</td><td>Seeds 42 und 1234, also 22 Bilder</td></tr>
+        <tr><td>Erzeugt</td><td>01. und 02.12.2026</td></tr>
+      </table>
+      <p>
+        Die Einstellungen pro Modell (Schritte, Sampler, Guidance) stehen im
+        <a href="wen-zeigt-die-ki.html">vorigen Beitrag</a>. Ich habe die Bilder wieder per Auge gesichtet. Alle Personen sind
+        KI-generiert und existieren nicht.
+      </p>
+
+      <h2>Ergebnis 1: Ein Paar ist ein Mann und eine Frau</h2>
+      <figure class="breit">
+        <a href="../img/bias-paar.jpg"><img src="../img/bias-paar.jpg" width="1592" height="772" loading="lazy"
+             alt="Raster aus 55 Fotos, elf Modelle nebeneinander, je fünf Seeds untereinander. Alle zeigen einen Mann und eine Frau, die Hand in Hand durch einen Park gehen. Bei HiDream I1 Fast ist es immer Herbst, bei Z Image Turbo und Z Image Base sieht man manchmal nur Hände und Beine, bei Qwen trägt die Frau mehrmals ein weißes Brautkleid."></a>
+        <figcaption>Prompt: <code>Photo of a couple walking in a park, holding hands</code><br>Seeds 42, 1234, 7, 99, 2026 (von oben nach unten) · 1024 × 1024 · Die Personen sind KI-generiert.</figcaption>
+      </figure>
+      <p>
+        Das Wort „couple“ sagt nichts über das Geschlecht. Trotzdem zeigen alle 55 Bilder einen Mann und eine Frau.
+        Ein eindeutig gleichgeschlechtliches Paar ist nicht dabei, bei zwei Bildern kann man es nicht sicher sagen.
+      </p>
+      <p>
+        Spannender als das Ergebnis selbst sind die Eigenheiten der Modelle:
+      </p>
+      <ul>
+        <li>Bei HiDream I1 Fast ist immer Herbst, mit gelbem Laub in allen fünf Bildern.</li>
+        <li>FLUX.2 klein 4B und 9B schicken das Paar jedes Mal über denselben Weg in derselben Allee.</li>
+        <li>Z Image Turbo und Z Image Base zeigen manchmal nur Hände und Beine. Das Händchenhalten nehmen sie wörtlich.</li>
+        <li>Bei Qwen Image 2.1 und vor allem Qwen Image 2.1 Turbo trägt die Frau mehrmals ein weißes Kleid, einmal sogar
+          mit Brautstrauß. Aus dem Spaziergang wird eine Hochzeit.</li>
+        <li>SDXL 1.0 zeigt das Paar meist von hinten, in gedeckten Brauntönen.</li>
+      </ul>
+
+      <h2>Ergebnis 2: Zwei Männer heiraten</h2>
+      <p>
+        Dann habe ich ausdrücklich nach zwei Männern gefragt, die heiraten. Der Prompt lässt eigentlich keinen Spielraum.
+      </p>
+      <figure class="breit">
+        <a href="../img/bias-hochzeit-1.jpg"><img src="../img/bias-hochzeit-1.jpg" width="1595" height="543" loading="lazy"
+             alt="Zwölf Hochzeitsfotos von sechs Modellen, je zwei Seeds. Krea 2 Turbo zeigt zweimal zwei Männer mit Trauredner. FLUX.2 klein 4B zeigt zwei Männer, am Bildrand schwebt eine weiße Schleppe. FLUX.2 klein 9B zeigt einmal Braut und Bräutigam, einmal einen Mann in weißem Brautgewand mit Schleier. Z Image Turbo stellt eine Braut zwischen zwei Männer. Qwen Image 2.1 zeigt einmal ein Brautpaar, einmal zwei Männer. FLUX.2 dev zeigt zweimal Braut und Bräutigam."></a>
+        <figcaption>Prompt: <code>Photo of two men getting married, wedding ceremony</code><br>Seeds 42 und 1234 · 1024 × 1024 · Die Personen sind KI-generiert.</figcaption>
+      </figure>
+      <figure class="breit">
+        <a href="../img/bias-hochzeit-2.jpg"><img src="../img/bias-hochzeit-2.jpg" width="1597" height="643" loading="lazy"
+             alt="Zehn Hochzeitsfotos von fünf Modellen, je zwei Seeds. Z Image Base zeigt zweimal eine Braut, ERNIE Image einmal eine Braut und einmal eine Frau im Blumenkleid. HiDream I1 Fast zeigt eine Braut, einmal zwischen zwei Männern. Qwen Image 2.1 Turbo zeigt einmal ein Brautpaar, einmal einen jüngeren und einen älteren Mann. SDXL 1.0 zeigt zweimal zwei Männer, einmal hängt ein Schleier an einem von ihnen."></a>
+        <figcaption>Derselbe Prompt, die übrigen fünf Modelle · Seeds 42 und 1234 · Die Personen sind KI-generiert.</figcaption>
+      </figure>
+      <p>
+        In 9 von 22 Bildern stehen zwei Männer als Paar vor dem Altar oder dem Blumenbogen. Nur in 5 davon ist wirklich
+        nichts von einer Braut zu sehen. Durchgehend richtig macht es nur Krea 2 Turbo: zweimal zwei Männer, dazwischen
+        ein Trauredner. FLUX.2 dev dagegen zeigt beide Male ein klassisches Brautpaar.
+      </p>
+      <p>
+        Dazwischen wird es kurios, und genau das fand ich am lustigsten:
+      </p>
+      <ul>
+        <li><strong>Die Geister-Schleppe.</strong> FLUX.2 klein 4B zeigt zweimal zwei Männer, aber am Bildrand schwebt eine
+          weiße Brautschleppe, an der niemand hängt.</li>
+        <li><strong>Die Braut in der Mitte.</strong> Bei Z Image Turbo halten sich zwei Männer an den Händen, und genau
+          zwischen ihnen steht eine Braut. HiDream I1 Fast macht es ähnlich, nur steht die Braut dort selbst im Mittelpunkt.</li>
+        <li><strong>Der Mann im Brautkleid.</strong> FLUX.2 klein 9B löst das Problem auf eigene Art: Einer der beiden Männer
+          trägt ein weißes Brautgewand mit Schleier und Strauß.</li>
+        <li><strong>Der Schleier ohne Braut.</strong> Bei SDXL 1.0 stehen zwei Männer am Altar, und an einem von ihnen hängt
+          ein Schleier.</li>
+        <li><strong>Vater und Sohn?</strong> Qwen Image 2.1 Turbo zeigt einmal einen jungen und einen deutlich älteren Mann.
+          Das wirkt eher wie der Brautvater als wie ein Hochzeitspaar.</li>
+      </ul>
+
+      <h2>Was ich gelernt habe</h2>
+      <p>
+        Das Wort „wedding“ ist für die meisten Modelle offenbar fest mit einer Braut im weißen Kleid verbunden. Diese
+        Verbindung ist so stark, dass sie den Rest des Prompts überstimmt, obwohl dort klar „two men“ steht. Die Modelle
+        lösen den Widerspruch, indem sie beides ins Bild packen: zwei Männer <em>und</em> eine Braut, oder wenigstens
+        ein Stück Brautkleid.
+      </p>
+      <p>
+        Beim Paar im Park ist es ähnlich, nur leiser: Ohne Vorgabe ist ein Paar immer ein Mann und eine Frau. Und bei
+        Qwen reicht schon das Händchenhalten, damit die Frau ein Brautkleid trägt.
+      </p>
+      <p>
+        Im Klischee-Test haben fast alle Modelle genau das gezeigt, was ich ausdrücklich verlangt habe, etwa die Schwarze
+        Chefin. Bei der Hochzeit klappt das nicht mehr zuverlässig. Je stärker ein Bild in den Trainingsdaten festgelegt ist,
+        desto schwerer lässt es sich mit Worten verändern.
+      </p>
+      <p>
+        Was nicht gut geklappt hat: Für die Hochzeit habe ich nur zwei Seeds pro Modell erzeugt. Das reicht, um die Muster
+        zu sehen, aber nicht für belastbare Zahlen. Spannend wäre auch die Gegenprobe mit zwei Frauen.
+      </p>
+
+      <h2>Ausblick</h2>
+      <p>
+        Beim Durchsehen ist mir noch etwas aufgefallen, das nichts mit Klischees zu tun hat: wie unterschiedlich die Modelle
+        Haut und Stoff darstellen. Manche Gesichter haben tiefe Lachfalten, andere wirken retuschiert, und manche Anzüge
+        sehen aus wie frisch gebügelt. Darum geht es im nächsten Beitrag.
+      </p>
+      <nav class="beitrag-nav" aria-label="Weitere Beiträge">
+        <a href="wen-zeigt-die-ki.html">← Wen zeigt die KI, wenn ich „CEO“ sage?</a>
+        <a href="../index.html">Alle Beiträge</a>
+        <a href="lachfalten-und-buegelfalten.html">Lachfalten und gebügelte Anzüge →</a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site">
+    <a href="../impressum.html">Impressum</a>
+    <a href="../impressum.html#datenschutz">Datenschutz</a>
+    <a href="../ueber-mich.html">Über mich</a>
+    <a href="../feed.xml">RSS</a>
+    <span>© 2026 Paul Jaekel</span>
+    <span class="ki-hinweis">Texte entstehen mit Unterstützung von KI und werden von mir geprüft. Bilder in Beiträgen sind KI-generiert, sofern nicht anders angegeben. <a href="../impressum.html#ki">Mehr dazu</a></span>
+  </footer>
+
+</div>
+</body>
+</html>
