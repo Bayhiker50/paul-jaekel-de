@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Sechs lokale Bildmodelle im Vergleich – Paul Jaekel</title>
+  <meta name="description" content="Sechs lokale Bildmodelle im Test: Auswahl, Wartezeit und erste Unterschiede.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <header class="site">
+    <a class="brand" href="../index.html"><span class="prompt">~/paul $</span> lokale-ki<span class="cursor"></span></a>
+    <nav>
+      <a href="../index.html">Beiträge</a>
+      <a href="../impressum.html">Impressum</a>
+    </nav>
+  </header>
+
+  <main>
+    <article>
+      <span class="tag">Bildmodelle</span>
+      <h1>Sechs lokale Bildmodelle im Vergleich: Wer kann was?</h1>
+      <div class="meta">08.12.2026 · Lesezeit ca. 4 Min.</div>
+
+      <p class="lead">
+        Bevor ich eigene Experimente mit Bildmodellen mache, wollte ich wissen: Welches Modell lohnt sich überhaupt auf
+        meinem Rechner? Ich habe sechs Modelle ausgewählt und alle mit denselben zwölf Aufgaben gefüttert. Hier stelle ich
+        sie vor und zeige, wo die Unterschiede liegen.
+      </p>
+
+      <h2>Die sechs Modelle</h2>
+      <p>
+        Ein <em>Bildmodell</em> erzeugt aus einer Textbeschreibung, dem <em>Prompt</em>, ein Bild. Die Modelle unterscheiden
+        sich vor allem in ihrer Größe: mehr Parameter bedeuten meist mehr Können, aber auch mehr Rechenzeit und Speicher.
+        „Turbo“-Varianten sind darauf getrimmt, mit wenigen Rechenschritten auszukommen.
+      </p>
+      <p>
+        Bei der Auswahl wollte ich vor allem Vielfalt: kleine und große Modelle, verschiedene Modellfamilien, und alle
+        sollten auf meinem Rechner laufen, ohne dass ein Bild ewig dauert. Von FLUX.2 habe ich gleich drei Größen
+        genommen. So sehe ich, was ein größeres Modell derselben Familie wirklich besser macht.
+      </p>
+      <table class="spec">
+        <tr><th>Modell</th><th>Rolle im Test</th></tr>
+        <tr><td>FLUX.2 klein 4B</td><td>kleinstes und schnellstes Modell</td></tr>
+        <tr><td>FLUX.2 klein 9B</td><td>mittlere Größe der FLUX.2-Familie</td></tr>
+        <tr><td>FLUX.2 dev</td><td>großes Modell der FLUX.2-Familie</td></tr>
+        <tr><td>Z Image Turbo</td><td>schnelles Modell einer anderen Familie</td></tr>
+        <tr><td>Krea 2 Turbo</td><td>schnelles Modell einer anderen Familie</td></tr>
+        <tr><td>Qwen Image 2.1</td><td>großes Modell einer anderen Familie</td></tr>
+      </table>
+
+      <h2>Setup</h2>
+      <table class="spec">
+        <tr><td>Software</td><td>Draw Things</td></tr>
+        <tr><td>Hardware</td><td>Mac mini, Apple M5 Pro, 64 GB Arbeitsspeicher</td></tr>
+        <tr><td>Bildgröße</td><td>1024 × 1024 Pixel</td></tr>
+        <tr><td>Aufgaben</td><td>12 (Foto, Produkt, Text auf Deutsch, Englisch und Spanisch, Prompt-Treue, zwei Malstile, Diagramm, zwei Fachbilder)</td></tr>
+        <tr><td>Seeds</td><td>42 und 1234, also zwei Bilder pro Aufgabe und Modell</td></tr>
+        <tr><td>Bilder gesamt</td><td>144, erzeugt am 29.11.2026</td></tr>
+      </table>
+      <p>
+        Jedes Modell lief mit den Einstellungen, die für es gedacht sind. Die Turbo- und klein-Modelle brauchen nur
+        4 bis 8 Rechenschritte, die großen Modelle 28 bis 40. Alle Modelle liefen als komprimierte 8-Bit-Version,
+        Z Image Turbo als 6-Bit-Version.
+      </p>
+      <table class="spec">
+        <tr><th>Modell</th><th class="num">Schritte</th><th>Sampler</th><th class="num">Guidance</th></tr>
+        <tr><td>FLUX.2 klein 4B</td><td class="num">4</td><td>DDIM Trailing</td><td class="num">1,0</td></tr>
+        <tr><td>FLUX.2 klein 9B</td><td class="num">4</td><td>DDIM Trailing</td><td class="num">1,0</td></tr>
+        <tr><td>Z Image Turbo</td><td class="num">8</td><td>UniPC Trailing</td><td class="num">1,0</td></tr>
+        <tr><td>Krea 2 Turbo</td><td class="num">8</td><td>Euler A Trailing</td><td class="num">1,0</td></tr>
+        <tr><td>Qwen Image 2.1</td><td class="num">40</td><td>DDIM Trailing</td><td class="num">1,0</td></tr>
+        <tr><td>FLUX.2 dev</td><td class="num">28</td><td>DDIM Trailing</td><td class="num">4,5</td></tr>
+      </table>
+      <p>
+        <em>Guidance</em> legt fest, wie streng sich das Modell an den Prompt hält. Der <em>Sampler</em> ist das
+        Rechenverfahren, mit dem das Bild Schritt für Schritt aus Rauschen entsteht.
+      </p>
+      <p>
+        Der <em>Seed</em> ist die Startzahl für den Zufall. Mit gleichem Seed und gleichem Prompt kommt dasselbe Bild heraus.
+        So lässt sich ein Test wiederholen.
+      </p>
+
+      <h2>Wie lange dauert ein Bild?</h2>
+      <p>
+        Der größte Unterschied zeigt sich schon vor dem ersten Blick aufs Bild: in der Wartezeit.
+        Gemessen habe ich die Sekunden pro Bild, ohne das erste Bild nach einem Modellwechsel, weil dort das Laden mitzählt.
+      </p>
+      <table class="spec">
+        <tr><th>Modell</th><th class="num">Sekunden pro Bild (Median)</th></tr>
+        <tr><td>FLUX.2 klein 4B</td><td class="num">8</td></tr>
+        <tr><td>FLUX.2 klein 9B</td><td class="num">16</td></tr>
+        <tr><td>Z Image Turbo</td><td class="num">23</td></tr>
+        <tr><td>Krea 2 Turbo</td><td class="num">46</td></tr>
+        <tr><td>Qwen Image 2.1</td><td class="num">127</td></tr>
+        <tr><td>FLUX.2 dev</td><td class="num">384</td></tr>
+      </table>
+      <p>
+        Zwischen dem schnellsten und dem langsamsten Modell liegt also etwa der Faktor 50. Für 50 Bilder mit FLUX.2 dev
+        brauche ich gut fünf Stunden, mit FLUX.2 klein 4B knapp sieben Minuten.
+      </p>
+
+      <h2>Ergebnisse: Zählen und Formen</h2>
+      <p>
+        Ein einfacher Test zeigt schon viel: Auf einem Holztisch sollen links ein roter Würfel, in der Mitte eine grüne
+        Pyramide, rechts zwei blaue Kugeln und vorne ein gelber Ring liegen. Das prüft, ob ein Modell den Prompt genau umsetzt oder nur ungefähr.
+      </p>
+      <figure>
+        <img src="../img/bildtest-formen.jpg" width="1600" height="1144" loading="lazy"
+             alt="Sechs Bilder im Raster: roter Würfel, grüne Pyramide, blaue Kugeln und gelber Ring auf einem Holztisch, je ein Bild pro Modell. FLUX.2 klein 4B zeigt nur eine Kugel, Qwen Image 2.1 einen flachen Ring.">
+        <figcaption>Prompt: <code>On a wooden table: on the left a red cube, in the middle a green pyramid, on the right two blue spheres, one yellow ring in front</code><br>Seed 42 · 1024 × 1024 · alle sechs Modelle</figcaption>
+      </figure>
+      <p>
+        Fünf Modelle legen zwei blaue Kugeln hin, FLUX.2 klein 4B nur eine. Beim Ring zeigen die beiden kleinen FLUX-Modelle
+        eher zwei ineinander liegende Ringe, Qwen Image 2.1 eine flache Scheibe.
+      </p>
+
+      <h2>Ergebnisse: Fotos</h2>
+      <p>
+        Bei Fotomotiven liegen die Modelle näher beieinander als bei Text. Das erste Motiv ist ein Fuchs auf einem
+        Waldweg im Morgennebel.
+      </p>
+      <figure>
+        <img src="../img/bildtest-fuchs.jpg" width="1408" height="1008" loading="lazy"
+             alt="Sechs Fotos eines roten Fuchses auf einem Schotterweg in einem nebligen Kiefernwald bei Sonnenaufgang, je eines pro Modell. Bei FLUX.2 klein 4B wirkt der Fuchs verdoppelt und verschmolzen.">
+        <figcaption>Prompt: <code>Misty pine forest at sunrise, a narrow gravel path, a red fox standing on the path, photorealistic, natural light</code><br>Seed 42 · 1024 × 1024</figcaption>
+      </figure>
+      <p>
+        Alle sechs Bilder sind auf den ersten Blick brauchbar. Die Unterschiede liegen in der Bildgestaltung: Krea 2 Turbo
+        stellt den Fuchs groß in den Vordergrund, Qwen Image 2.1 zeigt ihn winzig in der Mitte des Wegs.
+        Beim genauen Hinsehen fällt FLUX.2 klein 4B ab: Sein Fuchs sieht aus wie zwei ineinander verschmolzene Tiere.
+      </p>
+      <p>
+        Das zweite Motiv ist ein Porträt. Bei Gesichtern und Händen fallen Fehler besonders schnell auf.
+      </p>
+      <figure>
+        <img src="../img/bildtest-portraet.jpg" width="1600" height="1144" loading="lazy"
+             alt="Sechs Porträtfotos einer lachenden älteren Frau mit grauem Haar, die mit beiden Händen eine Tasse Tee hält, im weichen Fensterlicht, je eines pro Modell. Die Frau ist KI-generiert und nicht real.">
+        <figcaption>Prompt: <code>Portrait photo of an elderly woman with grey hair, laughing, holding a cup of tea with both hands, soft window light</code><br>Seed 42 · 1024 × 1024 · Die Person ist KI-generiert.</figcaption>
+      </figure>
+      <p>
+        Hier liefern alle sechs Modelle ein überzeugendes Foto, auch die kleinen. Die Hände, früher die typische
+        Schwachstelle von Bildmodellen, sind überall plausibel. Auffällig ist eher, wie ähnlich sich viele Bilder sind:
+        grauer Strickpullover, helle Tasse, Fenster links oder rechts. Z Image Turbo weicht als einziges ab und zeigt
+        eine asiatisch wirkende Frau mit einem Glas Tee.
+      </p>
+
+      <h2>Was ich gelernt habe</h2>
+      <p>
+        Bei den Fotos liefert FLUX.2 dev für mich meist die beste Bildqualität, mit den feinsten Details.
+        Knapp dahinter liegt Krea 2 Turbo. Beim Text war Krea 2 Turbo sogar besser: Es hat alle drei Schilder fehlerfrei
+        geschrieben, FLUX.2 dev nur zwei davon (mehr dazu im <a href="kann-ein-bildmodell-schreiben.html">nächsten Beitrag</a>).
+      </p>
+      <p>
+        Den Ausschlag gibt für mich die Zeit: Krea 2 Turbo braucht etwa 46 Sekunden pro Bild, FLUX.2 dev gut sechs Minuten.
+        Für viele Aufgaben ist Krea 2 Turbo deshalb wohl die beste Wahl. FLUX.2 dev nehme ich, wenn es auf das letzte
+        Detail ankommt und ich warten kann.
+      </p>
+      <p>
+        Überrascht hat mich, wie ähnlich sich die Porträts sind. Sechs Modelle, sechs fast gleiche Frauen. Das ist vermutlich
+        kein Zufall: Ein Modell zeigt eher das, was in seinen Trainingsdaten häufig vorkam. Genau das schaue ich mir
+        als Nächstes genauer an.
+      </p>
+      <p>
+        Nicht gut geklappt haben die beiden kleinen FLUX-Modelle. Sie sind schnell, aber sie zählen falsch, verschmelzen
+        Tiere und verschreiben sich. Für einen schnellen Entwurf reichen sie, für ein fertiges Bild meist nicht.
+      </p>
+
+      <h2>Ausblick</h2>
+      <p>
+        Beim Test ist mir eine Aufgabe besonders aufgefallen: Text im Bild. Darum geht es im nächsten Beitrag,
+        <a href="kann-ein-bildmodell-schreiben.html">Kann ein lokales Bildmodell schreiben?</a>
+        Danach schaue ich mir an, welche Klischees in den Modellen stecken, wenn ich nach Berufen frage.
+      </p>
+    </article>
+  </main>
+
+  <footer class="site">
+    <a href="../index.html">← Alle Beiträge</a>
+    <a href="../impressum.html">Impressum &amp; Datenschutz</a>
+    <span class="ki-hinweis">Texte entstehen mit Unterstützung von KI und werden von mir geprüft. Bilder in Beiträgen sind KI-generiert, sofern nicht anders angegeben. <a href="../impressum.html#ki">Mehr dazu</a></span>
+  </footer>
+
+</div>
+</body>
+</html>

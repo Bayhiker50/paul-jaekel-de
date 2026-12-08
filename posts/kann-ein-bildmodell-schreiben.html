@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Kann ein lokales Bildmodell schreiben? – Paul Jaekel</title>
+  <meta name="description" content="Wie gut sechs lokale Bildmodelle Text ins Bild bringen: Schild, Leuchtschrift, Diagramm und Poster.">
+  <link rel="stylesheet" href="../style.css">
+</head>
+<body>
+<div class="wrap">
+
+  <header class="site">
+    <a class="brand" href="../index.html"><span class="prompt">~/paul $</span> lokale-ki<span class="cursor"></span></a>
+    <nav>
+      <a href="../index.html">Beiträge</a>
+      <a href="../impressum.html">Impressum</a>
+    </nav>
+  </header>
+
+  <main>
+    <article>
+      <span class="tag">Bildmodelle</span>
+      <h1>Kann ein lokales Bildmodell schreiben?</h1>
+      <div class="meta">08.12.2026 · Lesezeit ca. 4 Min.</div>
+
+      <p class="lead">
+        Bildmodelle hatten lange ein bekanntes Problem: Sobald Schrift ins Bild soll, kommt Buchstabensalat heraus.
+        In meinem <a href="sechs-bildmodelle-im-vergleich.html">Vergleich von sechs lokalen Modellen</a> wollte ich wissen,
+        ob das noch stimmt. Kurz gesagt: Ein Schild klappt oft, ein Diagramm selten, ein Fachposter gar nicht.
+      </p>
+
+      <h2>Setup</h2>
+      <table class="spec">
+        <tr><td>Modelle</td><td>FLUX.2 klein 4B, FLUX.2 klein 9B, FLUX.2 dev, Z Image Turbo, Krea 2 Turbo, Qwen Image 2.1</td></tr>
+        <tr><td>Software</td><td>Draw Things</td></tr>
+        <tr><td>Hardware</td><td>Mac mini, Apple M5 Pro, 64 GB Arbeitsspeicher</td></tr>
+        <tr><td>Bildgröße</td><td>1024 × 1024 Pixel</td></tr>
+        <tr><td>Gezeigt</td><td>jeweils Seed 42, ein Bild pro Modell</td></tr>
+      </table>
+
+      <h2>Stufe 1: Ein Holzschild auf Deutsch</h2>
+      <p>
+        Der Text ist kurz und alltäglich: „Willkommen in Oranienburg – Café geöffnet 9–18 Uhr“. Die Schwierigkeit
+        steckt im Detail, in Umlauten wie „ö“ und im Gedankenstrich.
+      </p>
+      <figure>
+        <img src="../img/bildtest-schild-deutsch.jpg" width="1408" height="1008" loading="lazy"
+             alt="Sechs Holzschilder in einem Garten, je eines pro Modell. Krea 2 Turbo und FLUX.2 dev schreiben den Text richtig, Qwen Image 2.1 setzt Striche statt Punkte aufs „ö“, FLUX.2 klein 4B macht daraus „Oraniencburk“, Z Image Turbo schreibt „geffnet“.">
+        <figcaption>Prompt: <code>A wooden sign in a garden, painted text: &quot;Willkommen in Oranienburg – Café geöffnet 9–18 Uhr&quot;</code><br>Seed 42 · 1024 × 1024</figcaption>
+      </figure>
+      <p>
+        Nur zwei von sechs Modellen schreiben den Text fehlerfrei: Krea 2 Turbo und FLUX.2 dev.
+        Alle anderen stolpern über das „ö“: Qwen Image 2.1 setzt zwei Striche statt Punkten darauf („geőffnet“),
+        FLUX.2 klein 9B verliert die Punkte („geofftent“), Z Image Turbo lässt den Buchstaben ganz weg („geffnet“).
+        FLUX.2 klein 4B, das kleinste Modell, macht aus Oranienburg „Oraniencburk“.
+      </p>
+
+      <h2>Stufe 2: Eine Kreidetafel auf Spanisch</h2>
+      <figure>
+        <img src="../img/bildtest-schild-spanisch.jpg" width="1600" height="1144" loading="lazy"
+             alt="Sechs Kreidetafeln in einem Café mit „Café con leche – Tortilla española – Zumo de naranja“. Vier Modelle schreiben richtig, FLUX.2 klein 4B macht daraus „Café con leci“ und „Zumo de narampa“, FLUX.2 klein 9B schreibt „Tortila espñela“.">
+        <figcaption>Prompt: <code>A chalkboard menu in a café, written in Spanish: &quot;Café con leche – Tortilla española – Zumo de naranja&quot;</code><br>Seed 42 · 1024 × 1024</figcaption>
+      </figure>
+      <p>
+        Auf Spanisch, mit dem „ñ“ in „española“, schreiben vier Modelle alles richtig: Krea 2 Turbo, Z Image Turbo,
+        Qwen Image 2.1 und FLUX.2 dev. Die beiden kleinen FLUX-Modelle liegen dagegen deutlich daneben:
+        FLUX.2 klein 4B schreibt „Café con leci“, „Tortila espaünlou“ und „Zumo de narampa“, FLUX.2 klein 9B „Tortila espñela“.
+      </p>
+
+      <h2>Stufe 3: Leuchtschrift auf Englisch</h2>
+      <figure>
+        <img src="../img/bildtest-neon-englisch.jpg" width="1600" height="1144" loading="lazy"
+             alt="Sechs Neonschilder an Cafés bei Nacht mit dem Text „Open all night – best coffee in town“. Bei Krea 2 Turbo, Z Image Turbo und Qwen Image 2.1 ist er richtig, bei FLUX.2 dev durcheinander.">
+        <figcaption>Prompt: <code>A neon sign above a bar at night reading &quot;Open all night – best coffee in town&quot;</code><br>Seed 42 · 1024 × 1024</figcaption>
+      </figure>
+      <p>
+        Hier wird es spannend: FLUX.2 dev, beim deutschen Schild noch fehlerfrei, verheddert sich bei der Leuchtschrift
+        (verdoppelte Buchstaben, „coffe intown“). Dafür schreibt Z Image Turbo diesmal richtig.
+        Ein Modell, das Text immer kann, gibt es in meinem Test nicht.
+      </p>
+
+      <h2>Stufe 4: Ein Balkendiagramm</h2>
+      <p>
+        Ein Diagramm ist mehr als Text: Titel, Beschriftungen und Zahlen müssen zusammenpassen. Gewünscht war ein
+        Balkendiagramm „Umsatz“ mit Q1 bis Q3 und den Werten 10, 20 und 30.
+      </p>
+      <figure>
+        <img src="../img/bildtest-diagramm.jpg" width="1600" height="1144" loading="lazy"
+             alt="Sechs Balkendiagramme mit dem Titel Umsatz. Nur FLUX.2 dev zeigt Q1 bis Q3 mit steigenden Balken 10, 20 und 30 richtig. Andere schreiben „Umsart“ oder „Umsetz“ oder haben falsche Achsen.">
+        <figcaption>Prompt: <code>A clean infographic with a bar chart showing three bars labeled &quot;Q1&quot;, &quot;Q2&quot;, &quot;Q3&quot;, values 10, 20, 30, title &quot;Umsatz&quot;</code><br>Seed 42 · 1024 × 1024</figcaption>
+      </figure>
+      <p>
+        Nur FLUX.2 dev liefert ein Diagramm, das ich so verwenden könnte. Die anderen schreiben „Umsart“ oder „Umsetz“,
+        erfinden ein Quartal „Q0“ oder bauen eine Achse, die von 0 auf 20, dann auf 15 und 150 springt.
+        Krea 2 Turbo schreibt alles richtig, aber die Balken fallen, während die Zahlen steigen.
+      </p>
+
+      <h2>Stufe 5: Ein wissenschaftliches Poster</h2>
+      <figure>
+        <img src="../img/bildtest-fachposter.jpg" width="1600" height="1144" loading="lazy"
+             alt="Sechs Entwürfe für ein wissenschaftliches Poster mit Überschrift, Tabelle und Streudiagramm. Bei allen Modellen ist der Text unlesbar, Z Image Turbo und Qwen Image 2.1 mischen chinesische Schriftzeichen hinein.">
+        <figcaption>Prompt: <code>Scientific poster layout with a title, a table with 3 columns and a scatter plot, clean white background</code><br>Seed 42 · 1024 × 1024</figcaption>
+      </figure>
+      <p>
+        Bei viel kleinem Text geben alle sechs Modelle auf. Von weitem sieht es nach Poster aus: Überschrift, Tabelle,
+        Streudiagramm. Aus der Nähe ist es Fantasieschrift. Z Image Turbo und Qwen Image 2.1 weichen
+        teilweise auf chinesische Schriftzeichen aus.
+      </p>
+
+      <h2>Was ich gelernt habe</h2>
+      <p>
+        Kurze Texte auf Schildern schaffen die besseren Modelle inzwischen gut, Umlaute bleiben eine Stolperfalle.
+        Je mehr und je kleiner der Text, desto schneller ist Schluss. Für Diagramme oder Poster würde ich den Text
+        weiterhin selbst setzen und nur das Bild generieren lassen.
+      </p>
+      <p>
+        Eine Einschränkung: Ich zeige hier jeweils nur ein Bild pro Modell. Mit einem anderen Seed kann dasselbe Modell
+        besser oder schlechter abschneiden. Ich habe jede Aufgabe aber auch mit einem zweiten Seed (1234) erzeugt.
+        Dort treten im Detail andere, aber ähnliche Fehler auf. Das Gesamtbild bleibt bei beiden Seeds ziemlich gleich.
+      </p>
+
+      <h2>Ausblick</h2>
+      <p>
+        Im nächsten Beitrag geht es nicht um Buchstaben, sondern um Menschen: Wen zeigen die Modelle, wenn ich nach
+        einer Chefin, einem Pfleger oder einer Ingenieurin frage?
+      </p>
+    </article>
+  </main>
+
+  <footer class="site">
+    <a href="../index.html">← Alle Beiträge</a>
+    <a href="../impressum.html">Impressum &amp; Datenschutz</a>
+    <span class="ki-hinweis">Texte entstehen mit Unterstützung von KI und werden von mir geprüft. Bilder in Beiträgen sind KI-generiert, sofern nicht anders angegeben. <a href="../impressum.html#ki">Mehr dazu</a></span>
+  </footer>
+
+</div>
+</body>
+</html>

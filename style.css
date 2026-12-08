@@ -167,3 +167,11 @@ footer.site a:hover { color: var(--accent); }
   .grid { grid-template-columns: 1fr; }
   nav a:first-child { margin-left: 0; }
 }
+
+/* KI-Hinweis im Fuß */
+footer.site .ki-hinweis { display: block; margin-top: 0.9rem; line-height: 1.6; }
+footer.site .ki-hinweis a { margin-right: 0; }
+
+/* Vergleichstabellen in Beiträgen */
+.spec th { text-align: left; font-weight: 500; color: var(--muted); padding: 0.45rem 0; }
+.spec td.num, .spec th.num { text-align: right; }
