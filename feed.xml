@@ -1,0 +1,24 @@
+<?xml version="1.0" encoding="utf-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Paul Jaekel – Lokale KI im Selbstversuch</title>
+    <link>https://paul-jaekel.de/</link>
+    <atom:link href="https://paul-jaekel.de/feed.xml" rel="self" type="application/rss+xml"/>
+    <description>Experimente mit lokalen KI-Modellen: Bildgenerierung, Sprachmodelle und was auf dem eigenen Rechner wirklich möglich ist.</description>
+    <language>de</language>
+    <item>
+      <title>Kann ein lokales Bildmodell schreiben?</title>
+      <link>https://paul-jaekel.de/posts/kann-ein-bildmodell-schreiben</link>
+      <guid>https://paul-jaekel.de/posts/kann-ein-bildmodell-schreiben</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0100</pubDate>
+      <description>Ein Holzschild klappt, ein Diagramm kaum, ein Fachposter gar nicht: Wie gut sechs lokale Modelle Text ins Bild bringen.</description>
+    </item>
+    <item>
+      <title>Sechs lokale Bildmodelle im Vergleich: Wer kann was?</title>
+      <link>https://paul-jaekel.de/posts/sechs-bildmodelle-im-vergleich</link>
+      <guid>https://paul-jaekel.de/posts/sechs-bildmodelle-im-vergleich</guid>
+      <pubDate>Tue, 08 Dec 2026 00:00:00 +0100</pubDate>
+      <description>Welche Bildmodelle ich ausgewählt habe, warum, und was ich für 8 Sekunden oder 6 Minuten Wartezeit bekomme.</description>
+    </item>
+  </channel>
+</rss>

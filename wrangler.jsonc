@@ -1,0 +1,11 @@
+// Einstellungen für Cloudflare (Workers mit statischen Dateien).
+// not_found_handling: Bei unbekannten Adressen wird 404.html angezeigt.
+{
+  "name": "paul-jaekel-de",
+  "compatibility_date": "2026-12-08",
+  "assets": {
+    "directory": ".",
+    "not_found_handling": "404-page",
+    "html_handling": "auto-trailing-slash"
+  }
+}
