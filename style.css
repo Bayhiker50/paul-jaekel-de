@@ -175,3 +175,44 @@ footer.site .ki-hinweis a { margin-right: 0; }
 /* Vergleichstabellen in Beiträgen */
 .spec th { text-align: left; font-weight: 500; color: var(--muted); padding: 0.45rem 0; }
 .spec td.num, .spec th.num { text-align: right; }
+
+/* Newsletter Blickweite */
+.nl-kopf { display: flex; align-items: center; gap: 1.25rem; margin-bottom: 1rem; }
+.nl-kopf img { width: 96px; height: 96px; border-radius: 50%; border: 1px solid var(--line); flex-shrink: 0; }
+.nl-kopf h1 { margin: 0.3rem 0 0; }
+
+.ausgabe h3 { font-family: var(--sans); font-size: 1.05rem; font-weight: 600; letter-spacing: 0; margin: 0.3rem 0 0.35rem; }
+.meldung { padding: 1.1rem 0; border-top: 1px solid var(--line); }
+.meldung p { margin: 0; }
+.kat { font-family: var(--mono); font-size: 0.72rem; color: var(--muted); }
+.kat::before { content: ""; display: inline-block; width: 0.55em; height: 0.55em; border-radius: 50%; margin-right: 0.45em; vertical-align: 0.05em; background: var(--muted); }
+.kat.aw::before { background: #ea580c; }
+.kat.pr::before { background: #2563eb; }
+.kat.si::before { background: #dc2626; }
+.kat.ge::before { background: #9333ea; }
+.kat.bg::before { background: #eab308; }
+.kat.ui::before { background: #16a34a; }
+.quelle { font-family: var(--mono); font-size: 0.78rem; color: var(--muted); white-space: normal; }
+
+.neu { padding-left: 1.1rem; }
+.neu li { margin-bottom: 0.7rem; }
+.neu a { font-family: var(--mono); font-size: 0.78rem; }
+
+.ton-titel { font-family: var(--mono); font-size: 0.85rem; margin: 1.5rem 0 0.5rem; }
+.ton { display: flex; height: 10px; border-radius: 3px; overflow: hidden; }
+.ton .t1 { background: var(--accent); }
+.ton .t2 { background: var(--line); }
+.ton .t3 { background: #b4683a; }
+.ton-note { font-size: 0.85rem; color: var(--muted); margin-top: 0.6rem; }
+.nicht { font-size: 0.92rem; color: var(--muted); }
+
+.ausgaben-nav { margin-top: 3rem; padding-top: 1.25rem; border-top: 1px solid var(--line); display: flex; justify-content: space-between; flex-wrap: wrap; gap: 0.75rem; }
+.ausgaben-nav a { font-family: var(--mono); font-size: 0.8rem; margin: 0; }
+
+.abo { margin: 3.5rem 0 0; padding: 1.4rem 1.5rem; background: var(--accent-soft); border-left: 3px solid var(--accent); border-radius: 0 6px 6px 0; }
+.abo-title { font-family: var(--mono); font-size: 0.9rem; color: var(--accent); margin-bottom: 0.6rem; }
+.abo-actions { display: flex; flex-wrap: wrap; gap: 0.75rem; margin: 1rem 0; }
+.btn { font-family: var(--mono); font-size: 0.85rem; text-decoration: none; padding: 0.45rem 0.9rem; border-radius: 4px; background: var(--accent); color: var(--bg); border: 1px solid var(--accent); }
+.btn:hover { opacity: 0.88; }
+.btn.ghost { background: transparent; color: var(--accent); }
+.abo-note { font-size: 0.82rem; color: var(--muted); margin: 0; }
