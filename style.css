@@ -238,3 +238,7 @@ nav a[aria-current="page"] { color: var(--fg); }
 
 /* 404 */
 .fehler pre { margin: 1.5rem 0 2rem; }
+
+/* Breite Bildraster (z. B. elf Modelle nebeneinander) */
+figure.breit { width: min(1100px, calc(100vw - 2rem)); position: relative; left: 50%; transform: translateX(-50%); }
+figure.breit figcaption { max-width: 680px; margin-left: auto; margin-right: auto; padding: 0 0.5rem; }

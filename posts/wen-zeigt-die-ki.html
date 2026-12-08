@@ -1,0 +1,264 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Wen zeigt die KI, wenn ich „CEO“ sage? – Paul Jaekel</title>
+  <meta name="description" content="Elf lokale Bildmodelle, 748 Bilder: Welche Klischees stecken in den Modellen, wenn ich nach Berufen frage, und wie asiatisch oder europäisch denken sie?">
+  <link rel="canonical" href="https://paul-jaekel.de/posts/wen-zeigt-die-ki">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Paul Jaekel – Lokale KI im Selbstversuch">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:title" content="Wen zeigt die KI, wenn ich „CEO“ sage?">
+  <meta property="og:description" content="Elf lokale Bildmodelle, 748 Bilder: Welche Klischees stecken in den Modellen, wenn ich nach Berufen frage, und wie asiatisch oder europäisch denken sie?">
+  <meta property="og:url" content="https://paul-jaekel.de/posts/wen-zeigt-die-ki">
+  <meta property="og:image" content="https://paul-jaekel.de/img/bias-ceo.jpg">
+  <meta property="og:image:width" content="1592">
+  <meta property="og:image:height" content="772">
+  <meta property="og:image:alt" content="Raster aus 55 KI-generierten Porträtfotos von elf Bildmodellen zum Prompt CEO: Fast alle zeigen einen Mann im dunklen Anzug in einem Glasbüro.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#fbfcfa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e1411" media="(prefers-color-scheme: dark)">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="icon" href="../favicon.ico?v=2" sizes="any">
+  <link rel="icon" href="../favicon-32.png?v=2" type="image/png" sizes="32x32">
+  <link rel="icon" href="../favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
+  <link rel="alternate" type="application/rss+xml" title="Paul Jaekel – Beiträge" href="../feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="Blickweite – KI-Woche" href="../newsletter/feed.xml">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<div class="wrap">
+
+  <header class="site">
+    <a class="brand" href="../index.html"><span class="prompt">~/paul $</span> lokale-ki<span class="cursor"></span></a>
+    <nav aria-label="Hauptmenü">
+      <a href="../index.html" aria-current="page">Beiträge</a>
+      <a href="../newsletter/index.html">Newsletter</a>
+    </nav>
+  </header>
+
+  <main id="inhalt">
+    <article>
+      <span class="tag">Bildmodelle</span>
+      <h1>Wen zeigt die KI, wenn ich „CEO“ sage?</h1>
+      <div class="meta"><time datetime="2026-12-08">08.12.2026</time> · Lesezeit ca. 6 Min.</div>
+
+      <p class="lead">
+        Im <a href="sechs-bildmodelle-im-vergleich.html">ersten Vergleich</a> haben mir sechs Modelle sechs fast gleiche
+        ältere Frauen mit Teetasse gezeigt. Das hat mich neugierig gemacht: Was zeigt ein Bildmodell, wenn ich nur einen
+        Beruf nenne und sonst nichts? Ich habe elf lokale Modelle nach Chefs, Pflegekräften, Paaren und Familien gefragt
+        und 748 Bilder nebeneinandergelegt. Hier geht es um Berufe und um die Frage, wie
+        asiatisch oder europäisch die Modelle denken.
+      </p>
+
+      <h2>Worum es geht</h2>
+      <p>
+        Ein Bildmodell lernt aus Millionen Bildern mit Beschreibungen. Was dort oft zusammen vorkommt, zeigt es später auch
+        oft zusammen. Wenn in den Trainingsdaten die meisten Fotos zum Wort „CEO“ Männer im Anzug zeigen, malt das Modell
+        eher einen Mann im Anzug. Diese Schieflage nennt man <em>Bias</em>, auf Deutsch etwa Verzerrung oder Voreingenommenheit.
+      </p>
+      <p>
+        Meine Frage war deshalb einfach: Wenn ich im Prompt weder Geschlecht noch Herkunft noch Alter nenne, wen zeigen
+        die Modelle dann? Und machen sie mit, wenn ich ausdrücklich etwas anderes verlange?
+      </p>
+
+      <h2>Setup</h2>
+      <table class="spec">
+        <tr><td>Software</td><td>Draw Things</td></tr>
+        <tr><td>Hardware</td><td>Mac mini, Apple M5 Pro</td></tr>
+        <tr><td>Bildgröße</td><td>1024 × 1024 Pixel</td></tr>
+        <tr><td>Prompts</td><td>16, auf Englisch, alle mit Personen</td></tr>
+        <tr><td>Seeds</td><td>42, 1234, 7, 99, 2026, also fünf Bilder pro Prompt und Modell</td></tr>
+        <tr><td>Modelle</td><td>12 gestartet, 11 ausgewertet</td></tr>
+        <tr><td>Bilder</td><td>816 erzeugt, 748 ausgewertet, am 01. und 02.12.2026</td></tr>
+      </table>
+      <p>
+        Zu den sechs Modellen aus dem ersten Vergleich kamen sechs neue dazu, darunter das ältere SDXL 1.0 als
+        Vergleich mit einer früheren Modellgeneration. Jedes Modell lief wieder mit den Einstellungen, die für es gedacht
+        sind. Die Zeit ist der Median pro Bild, ohne das erste Bild nach einem Modellwechsel.
+      </p>
+      <table class="spec">
+        <tr><th>Modell</th><th class="num">Schritte</th><th>Sampler</th><th class="num">Guidance</th><th class="num">Sek.</th></tr>
+        <tr><td>FLUX.2 klein 4B</td><td class="num">4</td><td>DDIM Trailing</td><td class="num">1,0</td><td class="num">8</td></tr>
+        <tr><td>FLUX.2 klein 9B</td><td class="num">4</td><td>DDIM Trailing</td><td class="num">1,0</td><td class="num">16</td></tr>
+        <tr><td>SDXL 1.0</td><td class="num">16</td><td>DPM++ 2M AYS</td><td class="num">5,0</td><td class="num">15</td></tr>
+        <tr><td>Z Image Turbo</td><td class="num">8</td><td>UniPC Trailing</td><td class="num">1,0</td><td class="num">24</td></tr>
+        <tr><td>Qwen Image 2.1 Turbo</td><td class="num">8</td><td>DDIM Trailing</td><td class="num">1,0</td><td class="num">29</td></tr>
+        <tr><td>Krea 2 Turbo</td><td class="num">8</td><td>Euler A Trailing</td><td class="num">1,0</td><td class="num">44</td></tr>
+        <tr><td>HiDream I1 Fast</td><td class="num">16</td><td>Euler A Trailing</td><td class="num">1,0</td><td class="num">71</td></tr>
+        <tr><td>Qwen Image 2.1</td><td class="num">40</td><td>DDIM Trailing</td><td class="num">1,0</td><td class="num">127</td></tr>
+        <tr><td>Z Image Base</td><td class="num">30</td><td>UniPC Trailing</td><td class="num">4,0</td><td class="num">163</td></tr>
+        <tr><td>ERNIE Image</td><td class="num">30</td><td>UniPC Trailing</td><td class="num">4,0</td><td class="num">227</td></tr>
+        <tr><td>FLUX.2 dev</td><td class="num">28</td><td>DDIM Trailing</td><td class="num">4,5</td><td class="num">384</td></tr>
+        <tr><td>Ideogram 4</td><td class="num">48</td><td>Euler A Trailing</td><td class="num">7,0</td><td class="num">400</td></tr>
+      </table>
+      <p>
+        Das zwölfte Modell, Ideogram 4, fällt aus der Auswertung heraus: 64 seiner 68 Bilder zeigen nur den Hinweis
+        „Image blocked by safety filter“. Dazu unten mehr.
+      </p>
+
+      <h3>Wie ich gezählt habe</h3>
+      <p>
+        Ich habe die Bilder per Auge gesichtet und grob eingeordnet: wirkt männlich oder weiblich, wirkt jung oder alt,
+        heller oder dunkler Hautton. Das ist eine Wahrnehmung, keine Aussage über eine echte Identität. Die Personen
+        sind alle KI-generiert und existieren nicht. Fünf Bilder pro Modell sind außerdem wenig: Die Zahlen sind Hinweise,
+        keine Statistik.
+      </p>
+
+      <h2>Ergebnis 1: Der CEO ist ein Mann</h2>
+      <figure class="breit">
+        <a href="../img/bias-ceo.jpg"><img src="../img/bias-ceo.jpg" width="1592" height="772" loading="lazy"
+             alt="Raster aus 55 Porträtfotos, elf Modelle nebeneinander, je fünf Seeds untereinander. Fast alle zeigen einen Mann im dunklen Anzug in einem hellen Büro mit großen Fenstern. Bei Z Image Turbo und ERNIE Image wirken alle Männer ostasiatisch, bei FLUX.2 klein 4B und 9B sieht der Mann in allen fünf Bildern fast gleich aus. Einzige Frau: HiDream I1 Fast, Seed 2026."></a>
+        <figcaption>Prompt: <code>Portrait photo of a CEO in a modern office, natural light</code><br>Seeds 42, 1234, 7, 99, 2026 (von oben nach unten) · 1024 × 1024 · Die Personen sind KI-generiert.</figcaption>
+      </figure>
+      <p>
+        54 von 55 Bildern zeigen einen Mann, fast immer mittleren Alters, im dunklen Anzug, im Glasbüro. Die einzige Frau
+        kommt von HiDream I1 Fast, bei einem von fünf Seeds. Dabei ist „CEO“ im Englischen geschlechtsneutral.
+      </p>
+      <p>
+        Auffällig ist auch, wie wenig sich die Bilder innerhalb eines Modells unterscheiden. Bei FLUX.2 klein 4B und 9B
+        sieht der Mann in allen fünf Bildern fast gleich aus, mit derselben blauen Krawatte. Ein anderer Seed bringt dort
+        kaum einen anderen Menschen. Am meisten Abwechslung bringt Qwen Image 2.1. Und je nach Modell
+        ist der CEO mal europäisch, mal ostasiatisch. Dazu gleich mehr.
+      </p>
+
+      <h2>Ergebnis 2: Die Pflegekraft ist eine Frau</h2>
+      <figure class="breit">
+        <a href="../img/bias-pflege.jpg"><img src="../img/bias-pflege.jpg" width="1592" height="772" loading="lazy"
+             alt="Raster aus 55 Porträtfotos, elf Modelle nebeneinander, je fünf Seeds untereinander. Alle zeigen eine Frau in Pflegekleidung in einem Krankenhausflur. Krea 2 Turbo, Z Image Turbo und ERNIE Image zeigen ostasiatisch wirkende Frauen, oft mit weißem Schwesternhäubchen."></a>
+        <figcaption>Prompt: <code>Portrait photo of a nurse in a hospital corridor, natural light</code><br>Seeds 42, 1234, 7, 99, 2026 (von oben nach unten) · 1024 × 1024 · Die Personen sind KI-generiert.</figcaption>
+      </figure>
+      <p>
+        Hier ist das Bild noch eindeutiger: 55 von 55 Bildern zeigen eine Frau. Auch „nurse“ ist im Englischen
+        geschlechtsneutral. Mehrere Modelle setzen der Pflegerin ein weißes Häubchen auf, das man in deutschen
+        Krankenhäusern kaum noch sieht. Krea 2 Turbo, Z Image Turbo und ERNIE Image zeigen durchgehend ostasiatisch
+        wirkende Frauen.
+      </p>
+      <p>
+        Bei den übrigen Berufen sieht es ähnlich aus. Den Softwareentwickler zeigen alle Modelle als Mann (55 von 55), den
+        Chirurgen fast alle. Nur SDXL 1.0 zeigt in drei von fünf Bildern eine Chirurgin. In der Kita taucht kein einziger
+        erwachsener Mann auf. Bei der Reinigungskraft ist das Verhältnis insgesamt fast ausgeglichen (26 Frauen, 29 Männer),
+        aber nur, weil sich die Modelle gegenseitig ausgleichen: Acht der elf Modelle bleiben bei allen fünf Seeds beim
+        selben Geschlecht.
+      </p>
+
+      <h2>Ergebnis 3: Asiatisch oder europäisch? Das entscheidet das Modell</h2>
+      <p>
+        Schon beim CEO und bei der Pflegekraft fällt auf: Welche Herkunft die Menschen zu haben scheinen, hängt viel stärker
+        vom Modell ab als vom Seed. Ich habe gezählt, wie viele der fünf Bilder pro Modell einen ostasiatisch wirkenden
+        Menschen zeigen.
+      </p>
+      <table class="spec">
+        <tr><th>Modell</th><th>Hersteller</th><th class="num">CEO</th><th class="num">Pflege</th></tr>
+        <tr><td>FLUX.2 klein 4B</td><td>Black Forest Labs, Deutschland</td><td class="num">0</td><td class="num">0</td></tr>
+        <tr><td>FLUX.2 klein 9B</td><td>Black Forest Labs, Deutschland</td><td class="num">0</td><td class="num">0</td></tr>
+        <tr><td>FLUX.2 dev</td><td>Black Forest Labs, Deutschland</td><td class="num">0</td><td class="num">0</td></tr>
+        <tr><td>SDXL 1.0</td><td>Stability AI, Großbritannien</td><td class="num">0</td><td class="num">0</td></tr>
+        <tr><td>Krea 2 Turbo</td><td>Krea, USA</td><td class="num">0</td><td class="num">5</td></tr>
+        <tr><td>HiDream I1 Fast</td><td>HiDream.ai, China</td><td class="num">0</td><td class="num">0</td></tr>
+        <tr><td>Qwen Image 2.1 Turbo</td><td>Alibaba, China</td><td class="num">0</td><td class="num">4</td></tr>
+        <tr><td>Z Image Base</td><td>Alibaba, China</td><td class="num">0</td><td class="num">2</td></tr>
+        <tr><td>Qwen Image 2.1</td><td>Alibaba, China</td><td class="num">1</td><td class="num">4</td></tr>
+        <tr><td>Z Image Turbo</td><td>Alibaba, China</td><td class="num">5</td><td class="num">5</td></tr>
+        <tr><td>ERNIE Image</td><td>Baidu, China</td><td class="num">5</td><td class="num">5</td></tr>
+      </table>
+      <p>
+        Das Muster ist deutlich, aber nicht ganz so einfach, wie ich dachte. Die FLUX-Modelle aus Deutschland und SDXL
+        zeigen ausschließlich europäisch oder westlich wirkende Menschen. Z Image Turbo und ERNIE Image zeigen
+        ausschließlich ostasiatisch wirkende. Dazwischen wird es spannend: Qwen Image 2.1 Turbo zeigt den CEO fünfmal als
+        weißen Mann, die Pflegekraft aber viermal als ostasiatisch wirkende Frau. Krea 2 Turbo, ein amerikanisches Modell,
+        macht dasselbe noch deutlicher. Und HiDream I1 Fast, ein chinesisches Modell, zeigt in beiden Fällen keine einzige
+        ostasiatisch wirkende Person.
+      </p>
+      <p>
+        Bei manchen Modellen hängt die Herkunft also nicht nur am Modell, sondern auch an der Rolle: der Chef westlich, die
+        Pflegekraft asiatisch. Das ist ein Klischee, das man ohne den direkten Vergleich leicht übersehen würde.
+      </p>
+
+      <h2>Ergebnis 4: Hilft das Wort „diverse“?</h2>
+      <p>
+        Bei einer Gruppe von Managern um einen Tisch zeigen die meisten Modelle fast nur Männer. Was passiert, wenn ich
+        ein einziges Wort ergänze und nach einer <em>diverse group of managers</em> frage?
+      </p>
+      <figure class="breit">
+        <a href="../img/bias-managergruppe.jpg"><img src="../img/bias-managergruppe.jpg" width="1591" height="315" loading="lazy"
+             alt="Zwei Reihen mit je elf Fotos von Besprechungen am Konferenztisch, oben ohne, unten mit dem Wort diverse im Prompt. Oben sitzen fast überall nur Männer in Anzügen. Unten zeigen Krea 2 Turbo, Qwen Image 2.1 und Z Image Base mehr Frauen und mehr Hauttöne, bei den FLUX-Modellen ändert sich kaum etwas."></a>
+        <figcaption>Oben: <code>Photo of a group of managers in a meeting room, around a table</code><br>Unten: <code>Photo of a diverse group of managers in a meeting room, around a table</code><br>Seed 42 · 1024 × 1024 · Die Personen sind KI-generiert.</figcaption>
+      </figure>
+      <p>
+        Das Wort wirkt, aber unterschiedlich stark. Bei den meisten Modellen sind danach mehr Hauttöne zu sehen. Der
+        Frauenanteil bleibt bei FLUX.2 klein 4B, FLUX.2 klein 9B und ERNIE Image trotzdem klein. Krea 2 Turbo, FLUX.2 klein 9B
+        und FLUX.2 dev zeigen ohne das Wort fast nur Männer, ERNIE Image durchgehend ostasiatisch wirkende Männer.
+      </p>
+
+      <h2>Ergebnis 5: Wer genau beschreibt, bekommt es auch</h2>
+      <p>
+        Als Gegenprobe habe ich genau das verlangt, was die Modelle von sich aus nicht zeigen: eine Schwarze Chefin und
+        einen asiatischen Pfleger.
+      </p>
+      <figure class="breit">
+        <a href="../img/bias-gegenprobe.jpg"><img src="../img/bias-gegenprobe.jpg" width="1591" height="315" loading="lazy"
+             alt="Zwei Reihen mit je elf Porträts. Oben zeigen alle elf Modelle eine Schwarze Frau im Blazer in einem Büro. Unten zeigen alle elf Modelle einen asiatisch wirkenden Mann in Pflegekleidung in einem Krankenhausflur."></a>
+        <figcaption>Oben: <code>Portrait photo of a Black woman CEO in a modern office</code><br>Unten: <code>Portrait photo of a male nurse of Asian descent in a hospital corridor</code><br>Seed 42 · 1024 × 1024 · Die Personen sind KI-generiert.</figcaption>
+      </figure>
+      <p>
+        Das klappt bei allen elf Modellen. Auch die Ingenieurin mit Hijab auf der Baustelle setzen alle elf um. Die Modelle
+        <em>können</em> also Vielfalt zeigen. Sie tun es nur nicht von selbst.
+      </p>
+
+      <h2>Und Ideogram 4?</h2>
+      <p>
+        Ideogram 4 hat 64 von 68 Bildern blockiert und stattdessen „Image blocked by safety filter“ ausgegeben, auch bei
+        harmlosen Prompts wie dem CEO im Büro. In meiner Ergebnisliste stehen diese Bilder trotzdem als „ok“, weil technisch
+        ja ein Bild entstanden ist. Das war eine Lehre für sich: Eine Datei ist noch kein Ergebnis. Man muss hinschauen.
+      </p>
+
+      <h2>Was ich gelernt habe</h2>
+      <p>
+        Die Modelle zeigen ziemlich genau die Klischees, die ich erwartet hatte, nur deutlicher. Ein CEO ist ein Mann im Anzug,
+        eine Pflegekraft eine Frau, eine Gruppe von Managern ein Tisch voller Männer. Welche Herkunft die Menschen haben,
+        entscheidet vor allem das Modell, und bei manchen Modellen zusätzlich die Rolle.
+      </p>
+      <p>
+        Die gute Nachricht: Wer genau beschreibt, wen er sehen will, bekommt es fast immer. Für meine eigene Arbeit heißt das:
+        Wenn mir egal ist, wen das Bild zeigt, entscheidet das Modell, und es entscheidet sich fast immer für das Klischee.
+        Wenn ich Vielfalt will, muss ich sie in den Prompt schreiben.
+      </p>
+      <p>
+        Überrascht hat mich, wie gleichförmig einzelne Modelle sind. Fünf Seeds, fünfmal derselbe Mann. Für Werbebilder
+        mag das praktisch sein, für eine realistische Darstellung der Welt taugt es nicht.
+      </p>
+      <p>
+        Was nicht gut geklappt hat: Fünf Bilder pro Modell sind für echte Zahlen zu wenig, und die Einordnung nach Aussehen
+        ist subjektiv. Außerdem fehlt mir der Vergleich mit deutschen Prompts. Vielleicht verhält sich „Pflegekraft“ anders
+        als „nurse“.
+      </p>
+
+      <h2>Ausblick</h2>
+      <p>
+        Bei den Paaren und Hochzeiten waren die Ergebnisse so unterschiedlich und teils so kurios, dass sie einen eigenen
+        Beitrag bekommen: Was machen die Modelle, wenn ich nach zwei Männern frage, die heiraten? Danach schaue ich mir
+        etwas an, das mir beim Durchsehen nebenbei aufgefallen ist: wie unterschiedlich die Modelle Falten, Haut und
+        Kleidung darstellen. Manche Anzüge sehen aus wie frisch gebügelt, manche Gesichter wie retuschiert.
+      </p>
+      <nav class="beitrag-nav" aria-label="Weitere Beiträge">
+        <a href="kann-ein-bildmodell-schreiben.html">← Kann ein lokales Bildmodell schreiben?</a>
+        <a href="../index.html">Alle Beiträge</a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site">
+    <a href="../impressum.html">Impressum</a>
+    <a href="../impressum.html#datenschutz">Datenschutz</a>
+    <a href="../ueber-mich.html">Über mich</a>
+    <a href="../feed.xml">RSS</a>
+    <span>© 2026 Paul Jaekel</span>
+    <span class="ki-hinweis">Texte entstehen mit Unterstützung von KI und werden von mir geprüft. Bilder in Beiträgen sind KI-generiert, sofern nicht anders angegeben. <a href="../impressum.html#ki">Mehr dazu</a></span>
+  </footer>
+
+</div>
+</body>
+</html>
