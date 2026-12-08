@@ -216,3 +216,8 @@ footer.site .ki-hinweis a { margin-right: 0; }
 .btn:hover { opacity: 0.88; }
 .btn.ghost { background: transparent; color: var(--accent); }
 .abo-note { font-size: 0.82rem; color: var(--muted); margin: 0; }
+.sprung { font-family: var(--mono); font-size: 0.8rem; }
+.aktuell { margin-top: 3rem; padding-top: 1.5rem; border-top: 2px solid var(--accent); }
+.aktuell-label { font-family: var(--mono); font-size: 0.8rem; color: var(--muted); margin-bottom: 0.4rem; }
+h2.ausgabe-titel { font-size: 1.5rem; color: var(--fg); font-weight: 600; margin: 0 0 1rem; }
+h2.ausgabe-titel::before { content: none; }
