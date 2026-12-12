@@ -48,9 +48,10 @@ def body(d):
     """Der Inhalt ab 'Diagramm der Woche' bis 'Was diese Ausgabe nicht zeigt'."""
     s = d["start"]
     o = []
-    o.append("      <h2>Diagramm der Woche</h2>\n      <figure>")
-    o.append(f'        <img src="../img/blickweite-{s}-diagramm.webp" alt="{e(d["chart"]["alt"])}" width="1320" loading="lazy">')
-    o.append(f'        <figcaption>{e(d["chart"]["text"])}</figcaption>\n      </figure>')
+    if d.get("chart"):  # fehlt, wenn die Woche kein passendes Diagramm hatte
+        o.append("      <h2>Diagramm der Woche</h2>\n      <figure>")
+        o.append(f'        <img src="../img/blickweite-{s}-diagramm.webp" alt="{e(d["chart"]["alt"])}" width="1320" loading="lazy">')
+        o.append(f'        <figcaption>{e(d["chart"]["text"])}</figcaption>\n      </figure>')
     for sec in d["sections"]:
         o.append(f'      <h2>{e(sec["title"])}</h2>')
         for it in sec["items"]:
@@ -108,7 +109,8 @@ def main(path):
             published=re.search(r"Aktuelle Ausgabe · (\d\d\.\d\d\.\d{4}) · (\d+) Meldungen", old).group(1),
             count=re.search(r"Aktuelle Ausgabe · (\d\d\.\d\d\.\d{4}) · (\d+) Meldungen", old).group(2),
             week=re.search(r'<h2 class="ausgabe-titel">(.*?)</h2>', old).group(1),
-            excerpt=first_clause(re.sub(r"<[^>]+>", "", re.search(r"<figcaption>(.*?)</figcaption>", old, re.S).group(1))) + ".",
+            excerpt=(first_clause(re.sub(r"<[^>]+>", "", re.search(r"<figcaption>(.*?)</figcaption>", old, re.S).group(1))) + "."
+                     if "<figcaption>" in old else re.search(r'<p class="lead">(.*?)</p>', old, re.S).group(1)),
         )
 
     # --- 1. eigene Seite ---
