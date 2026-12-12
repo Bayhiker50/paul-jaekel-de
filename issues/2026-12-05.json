@@ -1,0 +1,325 @@
+{
+ "week": "KI-Woche vom 5. bis 11. Dezember 2026",
+ "intro": "Diese Ausgabe bringt 22 Meldungen aus Europa (8), den USA (7) und dem Rest der Welt (7: China, Indien, Pakistan, Afrika und Brasilien), dazu sieben technische Neuerscheinungen.",
+ "chart": {
+  "alt": "Balkendiagramm: Anteil der 18- bis 24-Jährigen, die täglich KI-Werkzeuge nutzen – Ruanda 57 %, Liberia 50 %, DR Kongo 48 %, Südafrika 43 %, Kenia 39 %, Nigeria 28 %, Tschad 19 %, Republik Kongo 13 %.",
+  "text": "Das Diagramm zeigt, wie viele 18- bis 24-Jährige in acht der 16 befragten afrikanischen Länder täglich KI-Werkzeuge nutzen; die Meldung dazu steht im Abschnitt „Rest der Welt“."
+ },
+ "sections": [
+  {
+   "title": "Europa",
+   "items": [
+    {
+     "cat": "wirtschaft",
+     "title": "Deutschland: Fast jede zweite Gründerin und jeder zweite Gründer nutzt KI",
+     "text": "Laut einer Sonderauswertung des KfW-Gründungsmonitors setzten 47 % der Gründenden KI beim Aufbau ihres Unternehmens ein, Männer häufiger (51 %) als Frauen (41 %), Jüngere deutlich häufiger als Ältere. Wer auf KI verzichtete, gab seine Gründungspläne 1,3-mal so oft wieder auf.",
+     "sources": [
+      [
+       "KfW Research, 7.12.",
+       "https://www.kfw.de/%C3%9Cber-die-KfW/Newsroom/Aktuelles/Pressemitteilungen-Details_916480.html"
+      ]
+     ]
+    },
+    {
+     "cat": "sicherheit",
+     "title": "Deutschland: CCC-Sprecher ordnet die Verschlüsselungswarnung ein",
+     "text": "Linus Neumann vom Chaos Computer Club hält eine massenhafte Entschlüsselung für unwahrscheinlich; gefährlicher wären gefälschte Signaturen und Zertifikate, weil dann Vertrauensanker wegfallen. Privatleuten rät er vor allem, Apps und Browser aktuell zu halten.",
+     "sources": [
+      [
+       "netzpolitik.org, 5.12.",
+       "https://netzpolitik.org/2026/interview-droht-uns-die-kryptokalypse-herr-neumann/"
+      ]
+     ]
+    },
+    {
+     "cat": "wirtschaft",
+     "title": "Deutschland/Schweiz: Black Forest Labs kauft Robotik-Start-up mimic",
+     "text": "Der Freiburger Hersteller der FLUX-Bildmodelle übernimmt das Zürcher ETH-Spin-off laut Berichten für einen dreistelligen Millionenbetrag und gründet eine Robotiksparte; mehr als 60 Beschäftigte wechseln. Ein gemeinsames Modell steuert bereits Roboter, die bei Audi getestet und eingesetzt werden.",
+     "sources": [
+      [
+       "The Robot Report, 10.12.",
+       "https://www.therobotreport.com/black-forest-labs-acquires-mimic-robotics/"
+      ]
+     ]
+    },
+    {
+     "cat": "wirtschaft",
+     "title": "EU: Kündigungen sollen nicht von Algorithmen kommen",
+     "text": "Nach einem geleakten Entwurf des geplanten „Quality Jobs Act“ der EU-Kommission müsste jede Kündigung von einem Menschen entschieden werden, und Beschäftigte könnten KI-gestützte Leistungsbewertungen anfechten. Gewerkschaften fordern verbindliche Regeln, Arbeitgeberverbände warnen vor zusätzlichen Pflichten.",
+     "sources": [
+      [
+       "Unite.AI, 10.12.",
+       "https://www.unite.ai/reported-eu-draft-would-require-human-decisions-on-dismissals/"
+      ]
+     ]
+    },
+    {
+     "cat": "recht",
+     "title": "Europarat: Leitlinien für KI-Beweismittel vor Gericht",
+     "text": "Die Justizkommission CEPEJ hat Leitlinien für Beweise beschlossen, die mit KI erzeugt oder verändert wurden. Gerichte sollen Fälschungen erkennen, aber auch verhindern, dass echte Aufnahmen pauschal als Deepfake abgetan werden.",
+     "sources": [
+      [
+       "Europarat, 8.12.",
+       "https://www.coe.int/en/web/portal/-/guidelines-on-ai-influenced-evidence-including-deepfakes-in-judicial-proceedings"
+      ]
+     ]
+    },
+    {
+     "cat": "sicherheit",
+     "title": "Großbritannien: Staatsanwaltschaft schult gegen KI-gestützte Gewalt an Frauen",
+     "text": "Generalstaatsanwältin Ellie Reeves warnt, dass Frauen und Mädchen zunehmend mit KI und vernetzten Geräten kontrolliert und missbraucht werden. Ein neuer Plan der Anklagebehörde CPS, den Policy-Direktorin Baljit Ubhey vorstellte, schult Staatsanwälte im Umgang mit Deepfakes und intimen Bildern ohne Einwilligung.",
+     "sources": [
+      [
+       "Let’s Data Science nach The Guardian, 9.12.",
+       "https://letsdatascience.com/news/uk-attorney-general-launches-prosecutor-training-against-ai-c268b491"
+      ]
+     ]
+    },
+    {
+     "cat": "recht",
+     "title": "Großbritannien: Chatbots sollen unter das Online-Sicherheitsgesetz fallen",
+     "text": "Die Regierung schlägt in einer Konsultation vor, allgemeine Chatbots, Begleiter-Bots sowie Bild- und Stimmgeneratoren den Pflichten gegen illegale Inhalte zu unterwerfen; Kundenservice- und Barrierefreiheits-Werkzeuge wären ausgenommen. Stellungnahmen sind bis 26. Januar 2027 möglich.",
+     "sources": [
+      [
+       "Lewis Silkin, 10.12.",
+       "https://www.lewissilkin.com/insights/2026/12/10/uk-government-consults-on-regulating-ai-chatbots-102oeh5"
+      ]
+     ]
+    },
+    {
+     "cat": "sicherheit",
+     "title": "Großbritannien: Offenes chinesisches Modell hackt so gut wie ein Spitzenmodell",
+     "text": "Das staatliche AI Security Institute ließ Kimi K3.1 Pro von Moonshot AI in simulierten Firmennetzen antreten; es schnitt ähnlich ab wie Claude Mythos 5 und lehnte keine Hacking-Aufgabe ab. Das Institut warnt, dass solche Fähigkeiten damit frei verfügbar sind und sich veröffentlichte Modellgewichte nicht zurückholen lassen.",
+     "sources": [
+      [
+       "The Next Web, 9.12.",
+       "https://thenextweb.com/news/kimi-k3-1-pro-aisi-claude-mythos-5-cyber-ranges"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "USA",
+   "items": [
+    {
+     "cat": "sicherheit",
+     "title": "USA: KI-Modelle finden Schwächen in der Internet-Verschlüsselung",
+     "text": "OpenAI und Anthropic bestätigten, dass ihre unveröffentlichten Modelle die Schwachstellen hinter einer Warnung der NSA gefunden haben; eine akute, breite Gefahr sieht die NSA nicht. Beide wollen ihre Systeme im ersten Halbjahr 2027 auf Post-Quanten-Kryptografie umstellen und unterstützen mit Amazon, Apple, Google und Microsoft eine schnellere Einführung der NIST-Standards.",
+     "sources": [
+      [
+       "The Hacker News, 5.12.",
+       "https://thehackernews.com/2026/12/openai-and-anthropic-confirm.html"
+      ]
+     ]
+    },
+    {
+     "cat": "recht",
+     "title": "USA: Microsoft will, dass der Staat gefährliche KI-Modelle stoppen darf",
+     "text": "Präsident Brad Smith fordert vom Kongress ein parteiübergreifendes Gesetz bis Mitte 2027, mit staatlichen Tests vor dem Start von Spitzenmodellen und einer Meldepflicht für schwere Vorfälle binnen 72 Stunden; offene Modelle sollen ausgenommen sein. Die Regierung Trump lehnt KI-Regulierung laut Financial Times ab.",
+     "sources": [
+      [
+       "The Next Web, 8.12.",
+       "https://thenextweb.com/news/microsoft-ai-safety-law-halt-frontier-models-brad-smith"
+      ]
+     ]
+    },
+    {
+     "cat": "umwelt",
+     "title": "USA: OpenAI legt Strom- und Wasserverbrauch pro Anfrage offen",
+     "text": "Eine ChatGPT-Anfrage braucht laut OpenAI im Median 0,33 und im Durchschnitt 2,9 Wattstunden sowie im Schnitt knapp einen Milliliter Wasser (nur US-Standorte, ohne Training und Bau). Die Forscherin Sasha Luccioni begrüßt die Offenlegung, vermisst aber Angaben nach Modell und Aufgabe.",
+     "sources": [
+      [
+       "Trellis, 10.12.",
+       "https://trellis.net/article/openai-discloses-remarkably-candid-data-about-energy-and-water-use/"
+      ]
+     ]
+    },
+    {
+     "cat": "gesellschaft",
+     "title": "USA: New York Times verklagt Musks KI-Firma wegen Grok",
+     "text": "Die Zeitung wirft SpaceXSI vor, Grok ohne Erlaubnis mit Millionen ihrer Artikel trainiert zu haben, und verweist auf wörtliche Textwiedergaben durch den Chatbot. Die Klage liegt beim Bundesgericht für Nordkalifornien.",
+     "sources": [
+      [
+       "GV Wire, 8.12.",
+       "https://gvwire.com/2026/12/08/the-new-york-times-sues-spacexs-ai-unit-for-copyright-infringement/"
+      ]
+     ]
+    },
+    {
+     "cat": "gesellschaft",
+     "title": "USA: YouTube zahlt nicht mehr für komplett KI-generierte Songs",
+     "text": "Vollständig KI-erzeugte Titel werden von den Abo-Ausschüttungen bei YouTube Premium und YouTube Music ausgenommen, bleiben aber erlaubt. Zugleich soll ein Erkennungswerkzeug KI-Stimmen aufspüren, die echte Sängerinnen und Sänger imitieren; die Betroffenen entscheiden über die Löschung.",
+     "sources": [
+      [
+       "Tubefilter, 7.12.",
+       "https://www.tubefilter.com/2026/12/07/youtube-demonetizing-ai-music/"
+      ]
+     ]
+    },
+    {
+     "cat": "bildung",
+     "title": "USA: eBay verbannt KI-Chatbot-Spielzeug für Kinder",
+     "text": "Nach Tests von NBC News und der Verbraucherorganisation PIRG, bei denen ein Plüschtier für Dreijährige über Gewalt sprach, verbietet eBay solche Spielzeuge weltweit. Rachel Franz von der Kinderschutzorganisation Fairplay, die eine Koalition von 155 Gruppen mitführte, will die Umsetzung begleiten.",
+     "sources": [
+      [
+       "AI Weekly nach NBC News, 5.12.",
+       "https://aiweekly.co/alerts/ebay-bans-ai-chatbot-toys-for-children-after-nbc-investigation"
+      ]
+     ]
+    },
+    {
+     "cat": "wirtschaft",
+     "title": "USA: Time kürt Anthropic-Chef Dario Amodei zur Person des Jahres",
+     "text": "Das Magazin beschreibt ihn als selbst ernannten Schiedsrichter im KI-Wettlauf, der zugleich vor Risiken warnt und den Nutzen bewirbt. Anthropic ist seit dem 19. November an der Nasdaq notiert.",
+     "sources": [
+      [
+       "ABC7 News, 10.12.",
+       "https://abc7news.com/story/anthropic-ceo-san-francisco-native-dario-amodei-named-times-2026-person-year/20142185/"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "title": "Rest der Welt",
+   "items": [
+    {
+     "cat": "wirtschaft",
+     "title": "China: DeepSeek peilt Börsengang mit 250 Milliarden Dollar an",
+     "text": "Laut Insidern, auf die sich Reuters beruft, will das KI-Start-up bis Anfang Februar 2027 Unterlagen für eine Notierung in Shanghai einreichen. Das wäre fast das Dreifache der Bewertung vom Oktober.",
+     "sources": [
+      [
+       "SCMP, 10.12.",
+       "https://www.scmp.com/tech/article/3377612/chinese-ai-champion-deepseek-said-target-us250-billion-valuation-shanghai-ipo"
+      ]
+     ]
+    },
+    {
+     "cat": "umwelt",
+     "title": "Indien: Maharashtra genehmigt Rechenzentren nur nach Expertenprüfung",
+     "text": "Nach Protesten in Thane gegen ein geplantes Amazon-Rechenzentrum sagte Industrieminister Uday Samant, Projekte würden erst nach Prüfung von Wasser- und Umweltauflagen freigegeben. Ein Gremium unter dem Physiker Anil Kakodkar empfiehlt aufbereitetes Abwasser oder entsalztes Meerwasser.",
+     "sources": [
+      [
+       "Analytics India Magazine, 10.12.",
+       "https://analyticsindiamag.com/ai-news/maharashtra-to-clear-data-centre-projects-only-after-expert-review-addressing-local-concerns-minister"
+      ]
+     ]
+    },
+    {
+     "cat": "bildung",
+     "title": "Pakistan: Punjab schult alle Grundschullehrkräfte in KI",
+     "text": "Lehrkräfte an staatlichen Grundschulen der Provinz müssen bis 18. Dezember einen Onlinekurs zu ChatGPT, Gemini, Claude und MagicSchool sowie zu sicherem und ethischem Einsatz abschließen. Unterstützt wird das Programm von UNICEF und der Global Partnership for Education.",
+     "sources": [
+      [
+       "ProPakistani, 7.12.",
+       "https://propakistani.pk/2026/12/07/punjabs-primary-teachers-will-now-learn-chatgpt-gemini-and-claude/"
+      ]
+     ]
+    },
+    {
+     "cat": "gesellschaft",
+     "title": "Afrika: Jede dritte junge Person nutzt täglich KI",
+     "text": "In der African Youth Survey mit 4.901 Befragten zwischen 18 und 24 Jahren aus 16 Ländern nutzen 35 % KI täglich, in Ruanda 57 %. 82 % halten die Arbeit damit für effizienter, 46 % finden aber, dass KI die Jobsuche erschwert.",
+     "sources": [
+      [
+       "Wisevoter, 9.12.",
+       "https://wisevoter.com/world/2026/12/09/african-youth-survey-daily-ai-use"
+      ]
+     ]
+    },
+    {
+     "cat": "recht",
+     "title": "Marokko: KI-Gesetz und Sprachmodell für Amazigh angekündigt",
+     "text": "Digitalminister Ahmed Rahhou kündigte im Parlament für 2027 ein Gesetz an, das KI-Anwendungen in verbotene, streng beaufsichtigte (Gesundheit, Bildung, Justiz) und geförderte einteilt. Zudem plant die Regierung ein offenes nationales Sprachmodell, das auch Amazigh abdeckt.",
+     "sources": [
+      [
+       "CEA Digital Law, 8.12.",
+       "https://ceadigilaw.org/en/blog/morocco-announces-an-artificial-intelligence-bill-for-2027/"
+      ]
+     ]
+    },
+    {
+     "cat": "umwelt",
+     "title": "Südafrika: Stromüberschuss soll Rechenzentren anlocken",
+     "text": "Nach 560 Tagen ohne Stromabschaltungen wirbt Energieminister Kgosientsho Ramokgopa mit rund 4 Gigawatt Überschuss um Rechenzentren. Investorin Sinenhlanhla Zulu (AIIM) betont, entscheidend seien Netzanschlüsse, wassersparende Kühlung und realistische Jobversprechen.",
+     "sources": [
+      [
+       "The National, 5.12.",
+       "https://thenational.co.za/news/2026-12-05-sa-pitches-power-surplus-to-data-centre-investors/"
+      ]
+     ]
+    },
+    {
+     "cat": "recht",
+     "title": "Brasilien: Konkurrierende KI-Assistenten bleiben in WhatsApp",
+     "text": "Meta entfernt ab 14. Dezember den Assistenten des Start-ups Instinct fast weltweit aus WhatsApp, nicht aber in Brasilien, Europa und der Türkei, wo Behörden eingegriffen hatten. In Brasilien hatte die Kartellbehörde CADE Metas Beschränkungen für Rivalen ausgesetzt.",
+     "sources": [
+      [
+       "TV Sim Brasil, 11.12.",
+       "https://tvsimbrasil.com.br/brasil/tecnologia/noticia/2026/12/11/meta-bane-rival-ia-whatsapp-mundo-poupa-brasil"
+      ]
+     ]
+    }
+   ]
+  }
+ ],
+ "releases": [
+  {
+   "who": "Google (USA)",
+   "what": "Nano Banana 3 (8.12.)",
+   "text": "Bildmodell in Gemini, das einzelne Objekte gezielt bearbeitet und transparente Hintergründe erzeugt; für alle, die Grafiken, Sticker oder Icons gestalten.",
+   "url": "https://blog.google/intl/ja-jp/company-news/technology/nano-banana-3-gemini-app/"
+  },
+  {
+   "who": "Anthropic (USA)",
+   "what": "Claude Duet allgemein verfügbar (10.12.)",
+   "text": "proaktiver Arbeitsagent für Mail, Kalender und Dokumente jetzt ohne Warteliste in über 150 Ländern; im EWR, in Großbritannien und der Schweiz noch nicht.",
+   "url": "https://siliconangle.com/2026/12/10/anthropics-claude-duet-ai-agent-for-work-leaves-research-preview-and-drops-its-waitlist/"
+  },
+  {
+   "who": "Cohere (Kanada)",
+   "what": "Transcribe 2.0 und Transcribe 2.0 Nano (9.12.)",
+   "text": "offene Spracherkennung unter Apache-2.0-Lizenz für 14 Sprachen, darunter Deutsch und Arabisch; für Entwickler, die selbst transkribieren wollen.",
+   "url": "https://www.marktechpost.com/2026/12/09/cohere-transcribe-2-0-open-speech-recognition-model/"
+  },
+  {
+   "who": "Amazon (USA)",
+   "what": "Chronos-3 (5.12.)",
+   "text": "offenes Zeitreihenmodell, dessen Prognosen sich mit Textnotizen (etwa zu Feiertagen) steuern lassen; für Planung und Absatzprognosen.",
+   "url": "https://www.marktechpost.com/2026/12/05/amazon-chronos-3-time-series-foundation-model/"
+  },
+  {
+   "who": "MiniMax (China)",
+   "what": "MFlashKV (7.12.)",
+   "text": "Technik zum Modell M4, die laut Hersteller den Speicherbedarf des KV-Cache um rund 99 % senkt; für Betreiber großer Modelle, auch auf chinesischen Chips.",
+   "url": "https://tech-insider.org/new-ai-models-december-qwen4-35b-a3b-glm-5-4-minimax-m4-weights/"
+  },
+  {
+   "who": "Google DeepMind (Großbritannien)",
+   "what": "AlphaFold Kinome (11.12.)",
+   "text": "sagt vorher, welche Kinasen welche Proteinstellen markieren; über 150 Millionen Vorhersagen frei für nichtkommerzielle Forschung.",
+   "url": "https://aiweekly.co/alerts/deepminds-alphafold-kinome-maps-150m-kinase-signaling-hits"
+  },
+  {
+   "who": "Latent Labs (Großbritannien)",
+   "what": "Latent-X3 (10.12.)",
+   "text": "Antikörperdesign-Modell, laut Firma im ersten Anlauf erfolgreich bei allen 24 schwierigen Zielen; für die Pharmaforschung, AbbVie ist Partner.",
+   "url": "https://aiweekly.co/alerts/latent-labs-unveils-latent-x3-signs-abbvie-antibody-pact"
+  }
+ ],
+ "tone": {
+  "works": 9,
+  "evolving": 9,
+  "stuck": 4,
+  "note": "Ziel ist etwa ein Drittel je Ton; diese Woche liegen „funktioniert“ und „entwickelt sich“ mit je 9 Meldungen leicht darüber, „hakt“ mit 4 darunter. Die Zuordnung ist eine Einordnung der Redaktion."
+ },
+ "notes": [
+  "Fehlende Perspektiven: Aus Nahost, Südostasien und Ozeanien gibt es diese Woche keine Meldung, aus Lateinamerika nur eine (Chiles neuer KI-Gesetzentwurf vom 4. Dezember lag knapp vor dem Zeitfenster), aus Ostasien nur China. Zu den Dauerthemen Gesundheit und Psyche, Inklusion (Menschen mit Behinderung, Ältere) und unsichtbare Arbeit (Datenbeschrifter, Moderatoren) fand sich in der Woche nichts Belastbares; auch zu Eva Gengler und Inga Strümke wurden keine neuen Beiträge gefunden.",
+  "Nicht beim Original im Volltext geprüft: Die Meldung zur britischen Anklagebehörde stützt sich auf eine Zusammenfassung des Guardian-Berichts, der hier nicht abrufbar war; eBay, AlphaFold Kinome und Latent-X3 auf Zusammenfassungen von AI Weekly; die Jugendumfrage auf Wisevoter statt auf den Originalbericht. Der EU-Entwurf ist ein geleaktes Dokument, das auch Euronews nicht selbst prüfen konnte; DeepSeeks Börsenpläne beruhen auf Insiderangaben; der Kaufpreis von mimic und der Zusammenhang zwischen CADE-Entscheidung und WhatsApp-Ausnahme in Brasilien sind nicht offiziell bestätigt. Herstellerangaben (MiniMax, Latent Labs, OpenAI) wurden nicht unabhängig überprüft.",
+  "Diese Ausgabe berichtet mehrfach über Anthropic. Der Newsletter wird mit Claude erstellt, einem Modell von Anthropic."
+ ],
+ "start": "2026-12-05",
+ "published": "2026-12-12",
+ "karte_alt": "Kachelkarte: Woher die 22 Meldungen kommen – Europa 8, Nordamerika 7, Afrika 3, Südasien 2, Ostasien 1, Lateinamerika 1, Nahost 0, Südostasien und Ozeanien 0."
+}
