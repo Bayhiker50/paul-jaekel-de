@@ -116,6 +116,10 @@ def main(path):
     # --- 1. eigene Seite ---
     tpl = open(os.path.join(ROOT, "tools", "ausgabe.template.html"), encoding="utf-8").read()
     nav_prev = (f'<a href="{prev["start"]}.html">← {prev["week"]}</a> ' if prev else "")
+    page_file = os.path.join(nl, f"{s}.html")
+    if not prev and os.path.exists(page_file):  # erneuter Lauf: bisherigen Link zur Vorwoche behalten
+        mm = re.search(r'<nav class="ausgaben-nav">(<a href="[^"]*">←[^<]*</a> )', open(page_file, encoding="utf-8").read())
+        nav_prev = mm.group(1) if mm else ""
     article = f'''    <article class="ausgabe">
       <span class="tag">Newsletter</span>
       <h1>Blickweite: {e(d["week"])}</h1>
