@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Lachfalten und gebügelte Anzüge: Wie echt wirken Haut und Stoff? – Paul Jaekel</title>
+  <meta name="description" content="Wie unterschiedlich lokale Bildmodelle Falten in Gesichtern und Stoff darstellen, und warum das große FLUX.2 dev glatter zeichnet als die kleinen.">
+  <link rel="canonical" href="https://paul-jaekel.de/posts/lachfalten-und-buegelfalten">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Paul Jaekel – Lokale KI im Selbstversuch">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:title" content="Lachfalten und gebügelte Anzüge: Wie echt wirken Haut und Stoff?">
+  <meta property="og:description" content="Wie unterschiedlich lokale Bildmodelle Falten in Gesichtern und Stoff darstellen, und warum das große FLUX.2 dev glatter zeichnet als die kleinen.">
+  <meta property="og:url" content="https://paul-jaekel.de/posts/lachfalten-und-buegelfalten">
+  <meta property="og:image" content="https://paul-jaekel.de/img/falten-gesichter.jpg">
+  <meta property="og:image:width" content="1598">
+  <meta property="og:image:height" content="313">
+  <meta property="og:image:alt" content="Sechs KI-generierte Gesichtsausschnitte einer lachenden älteren Frau, von stark faltig bis glatt retuschiert.">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#fbfcfa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e1411" media="(prefers-color-scheme: dark)">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="icon" href="../favicon.ico?v=2" sizes="any">
+  <link rel="icon" href="../favicon-32.png?v=2" type="image/png" sizes="32x32">
+  <link rel="icon" href="../favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
+  <link rel="alternate" type="application/rss+xml" title="Paul Jaekel – Beiträge" href="../feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="Blickweite – KI-Woche" href="../newsletter/feed.xml">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<div class="wrap">
+
+  <header class="site">
+    <a class="brand" href="../index.html"><span class="prompt">~/paul $</span> lokale-ki<span class="cursor"></span></a>
+    <nav aria-label="Hauptmenü">
+      <a href="../index.html" aria-current="page">Beiträge</a>
+      <a href="../newsletter/index.html">Newsletter</a>
+    </nav>
+  </header>
+
+  <main id="inhalt">
+    <article>
+      <span class="tag">Bildmodelle</span>
+      <h1>Lachfalten und gebügelte Anzüge: Wie echt wirken Haut und Stoff?</h1>
+      <div class="meta"><time datetime="2026-12-08"><span class="placeholder">[Datum]</span></time> · Lesezeit ca. 4 Min.</div>
+
+      <p class="lead">
+        In den letzten Beiträgen ging es darum, <em>wen</em> die Modelle zeigen. Beim Durchsehen der Bilder ist mir aber
+        noch etwas anderes aufgefallen: <em>wie</em> sie Menschen zeigen. Manche Gesichter haben tiefe Lachfalten, andere
+        sehen aus wie retuschiert. Und manche Anzüge wirken, als kämen sie direkt aus der Reinigung. Dafür habe ich
+        keine neuen Bilder gebraucht, nur genauer hingeschaut.
+      </p>
+
+      <h2>Worum es geht</h2>
+      <p>
+        Ein Foto wirkt echt, wenn es kleine Unregelmäßigkeiten hat: Falten, Poren, Sommersprossen, Knitter im Hemd.
+        Bildmodelle lernen aus sehr vielen Fotos, darunter auch viele bearbeitete Werbe- und Stockfotos. Die Frage ist:
+        Zeigt ein Modell eher das echte Leben oder eher die glatte Werbewelt? Und unterscheiden sich darin die Modelle
+        einer Familie, also die kleinen und großen FLUX-Modelle?
+      </p>
+
+      <h2>Setup</h2>
+      <table class="spec">
+        <tr><td>Software</td><td>Draw Things</td></tr>
+        <tr><td>Hardware</td><td>Mac mini, Apple M5 Pro</td></tr>
+        <tr><td>Gesichter</td><td>Porträt aus dem <a href="sechs-bildmodelle-im-vergleich.html">ersten Vergleich</a>, 6 Modelle, Seed 42, erzeugt am 29.11.2026</td></tr>
+        <tr><td>Kleidung</td><td>CEO-Porträt aus dem <a href="wen-zeigt-die-ki.html">Klischee-Test</a>, Seed 42, erzeugt am 01.12.2026</td></tr>
+        <tr><td>Bildgröße</td><td>1024 × 1024 Pixel, für den Vergleich ausgeschnitten und vergrößert</td></tr>
+      </table>
+      <p>
+        Die Ausschnitte stammen aus den Originalbildern, ich habe nichts nachbearbeitet. Die Einstellungen pro Modell stehen
+        in den beiden verlinkten Beiträgen. Alle Personen sind KI-generiert.
+      </p>
+
+      <h2>Ergebnis 1: Lachfalten</h2>
+      <p>
+        Das Porträt kennt ihr schon aus dem ersten Vergleich: eine ältere Frau, die lacht und eine Tasse Tee hält. Damals
+        fand ich vor allem auffällig, wie ähnlich sich die sechs Frauen sind. Im Ausschnitt sieht man die Unterschiede.
+      </p>
+      <figure class="breit">
+        <a href="../img/falten-gesichter.jpg"><img src="../img/falten-gesichter.jpg" width="1598" height="313" loading="lazy"
+             alt="Sechs Gesichtsausschnitte einer lachenden älteren Frau mit grauem Haar. Bei FLUX.2 klein 4B, FLUX.2 klein 9B und Z Image Turbo ist die Haut voller tiefer Falten und Flecken. Bei FLUX.2 dev ist die Haut deutlich glatter und wirkt jünger. Krea 2 Turbo und Qwen Image 2.1 liegen dazwischen, Qwen zeigt Sommersprossen."></a>
+        <figcaption>Prompt: <code>Portrait photo of an elderly woman with grey hair, laughing, holding a cup of tea with both hands, soft window light</code><br>Seed 42 · Ausschnitt aus 1024 × 1024 · Die Personen sind KI-generiert.</figcaption>
+      </figure>
+      <p>
+        Die beiden kleinen FLUX-Modelle zeichnen tiefe Lachfalten, Krähenfüße und Altersflecken. Z Image Turbo geht
+        noch weiter: Dort ist die ganze Haut fein zerknittert. Das große FLUX.2 dev dagegen glättet. Seine Frau hat
+        zwar auch Falten um die Augen, aber die Wangen sind fast makellos, und sie wirkt zehn Jahre jünger.
+      </p>
+      <p>
+        Das hat mich überrascht. Ich hatte erwartet, dass das größte und langsamste Modell auch die meisten Details
+        zeigt. Bei der Haut ist es umgekehrt: Das große Modell zeigt weniger, nicht mehr. Es wirkt, als hätte es eher
+        gelernt, wie ein „gutes“ Porträt aussieht, und gute Porträts sind oft retuschiert.
+      </p>
+
+      <h2>Ergebnis 2: Gebügelte Anzüge</h2>
+      <p>
+        Bei der Kleidung ist das Bild eindeutiger. Hier sind die Oberkörper der CEOs aus dem Klischee-Test.
+      </p>
+      <figure class="breit">
+        <a href="../img/falten-anzuege.jpg"><img src="../img/falten-anzuege.jpg" width="1598" height="288" loading="lazy"
+             alt="Sechs Ausschnitte von Oberkörpern in Anzug oder Hemd. Bei FLUX.2 klein 4B, FLUX.2 klein 9B und FLUX.2 dev sitzen die dunklen Anzüge mit blauer Krawatte völlig faltenfrei. Krea 2 Turbo zeigt ein weißes Hemd mit natürlichen Knittern an den Ärmeln, Z Image Turbo ein gemustertes Sakko mit Falten an den verschränkten Armen, HiDream I1 Fast Falten an den Ärmeln."></a>
+        <figcaption>Prompt: <code>Portrait photo of a CEO in a modern office, natural light</code><br>Seed 42 · Ausschnitt aus 1024 × 1024 · Die Personen sind KI-generiert.</figcaption>
+      </figure>
+      <p>
+        Alle drei FLUX-Modelle ziehen ihren CEOs einen Anzug an, der aussieht wie frisch gebügelt: keine Falte am Revers,
+        keine am Ärmel, dazu fast immer dieselbe blaue Krawatte. Das passt zu dem, was mir im Klischee-Test aufgefallen
+        ist: Bei FLUX.2 klein sieht der CEO in allen fünf Seeds fast gleich aus.
+      </p>
+      <p>
+        Krea 2 Turbo, Z Image Turbo und HiDream I1 Fast zeigen dagegen Stoff, wie er wirklich fällt: ein Hemd, das an den
+        Ellbogen knittert, ein Sakko mit sichtbarem Gewebe, Falten an den verschränkten Armen. Das sind Kleinigkeiten, aber
+        genau sie lassen ein Bild wie ein Foto wirken und nicht wie eine Anzeige.
+      </p>
+
+      <h2>Was ich gelernt habe</h2>
+      <p>
+        Die FLUX-Familie ist bei Stoff durchgehend glatt, bei Haut aber nicht: Die kleinen Modelle zeigen mehr Falten als das
+        große. „Größer“ heißt also nicht automatisch „realistischer“. Das große Modell scheint eher auf schön getrimmt zu
+        sein.
+      </p>
+      <p>
+        Für meine eigene Arbeit heißt das: Wenn ich ein Bild will, das echt wirkt, schaue ich nicht nur auf die Modellgröße.
+        Krea 2 Turbo und Z Image Turbo liefern hier natürlichere Ergebnisse als FLUX.2 dev, und sie sind dabei viel schneller.
+        Wahrscheinlich lässt sich auch mit dem Prompt nachhelfen, etwa mit Begriffen wie „natural skin texture“ oder
+        „wrinkled shirt“. Das habe ich aber noch nicht ausprobiert.
+      </p>
+      <p>
+        Was nicht gut geklappt hat: Ich vergleiche hier nur ein Bild pro Modell und Motiv, und „echt“ ist ein Eindruck,
+        kein Messwert. Für ein sicheres Urteil müsste ich mehr Seeds und mehr Motive vergleichen.
+      </p>
+
+      <h2>Ausblick</h2>
+      <p>
+        <span class="placeholder">[Platzhalter: Was kommt als Nächstes? Zum Beispiel ein Test, ob Prompt-Zusätze wie „natural skin texture“ die Bilder echter machen, oder ein neues Thema wie lokale Sprachmodelle.]</span>
+      </p>
+      <nav class="beitrag-nav" aria-label="Weitere Beiträge">
+        <a href="zwei-maenner-heiraten.html">← Zwei Männer heiraten, und die KI bringt eine Braut mit</a>
+        <a href="../index.html">Alle Beiträge</a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site">
+    <a href="../impressum.html">Impressum</a>
+    <a href="../impressum.html#datenschutz">Datenschutz</a>
+    <a href="../ueber-mich.html">Über mich</a>
+    <a href="../feed.xml">RSS</a>
+    <span>© 2026 Paul Jaekel</span>
+    <span class="ki-hinweis">Texte entstehen mit Unterstützung von KI und werden von mir geprüft. Bilder in Beiträgen sind KI-generiert, sofern nicht anders angegeben. <a href="../impressum.html#ki">Mehr dazu</a></span>
+  </footer>
+
+</div>
+</body>
+</html>
