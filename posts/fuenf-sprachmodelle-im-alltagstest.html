@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Denken kostet Zeit: Fünf lokale Sprachmodelle im Alltagstest – Paul Jaekel</title>
+  <meta name="description" content="Fünf Sprachmodelle, 17 Alltagsaufgaben, alles lokal auf dem Mac: Das beste Modell braucht 131 Minuten, das schnellste 6. Und der beste Kompromiss liegt dazwischen.">
+  <link rel="canonical" href="https://paul-jaekel.de/posts/fuenf-sprachmodelle-im-alltagstest">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Paul Jaekel – Lokale KI im Selbstversuch">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:title" content="Denken kostet Zeit: Fünf lokale Sprachmodelle im Alltagstest">
+  <meta property="og:description" content="Fünf Sprachmodelle, 17 Alltagsaufgaben, alles lokal auf dem Mac: Das beste Modell braucht 131 Minuten, das schnellste 6. Und der beste Kompromiss liegt dazwischen.">
+  <meta property="og:url" content="https://paul-jaekel.de/posts/fuenf-sprachmodelle-im-alltagstest">
+  <meta property="og:image" content="https://paul-jaekel.de/img/og-paul-jaekel.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Paul Jaekel – Lokale KI im Selbstversuch">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#fbfcfa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e1411" media="(prefers-color-scheme: dark)">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="icon" href="../favicon.ico?v=2" sizes="any">
+  <link rel="icon" href="../favicon-32.png?v=2" type="image/png" sizes="32x32">
+  <link rel="icon" href="../favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
+  <link rel="alternate" type="application/rss+xml" title="Paul Jaekel – Beiträge" href="../feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="Blickweite – KI-Woche" href="../newsletter/feed.xml">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<div class="wrap">
+
+  <header class="site">
+    <a class="brand" href="../index.html"><span class="prompt">~/paul $</span> lokale-ki<span class="cursor"></span></a>
+    <nav aria-label="Hauptmenü">
+      <a href="../index.html" aria-current="page">Beiträge</a>
+      <a href="../newsletter/index.html">Newsletter</a>
+    </nav>
+  </header>
+
+  <main id="inhalt">
+    <article>
+      <span class="tag">LLM lokal</span>
+      <h1>Denken kostet Zeit: Fünf lokale Sprachmodelle im Alltagstest</h1>
+      <div class="meta"><span class="placeholder">Datum folgt</span> · Lesezeit ca. 6 Min.</div>
+
+      <p class="lead">
+        Bisher ging es hier um Bildmodelle. Jetzt kommt die zweite große Gruppe dran: Sprachmodelle, also KI, die Text
+        liest und schreibt, wie ChatGPT, nur komplett auf meinem eigenen Rechner. Ich habe fünf davon an 17 Aufgaben aus
+        meinem Alltag getestet. Die Frage: Welches taugt etwas, und wie lange muss ich auf die Antwort warten?
+      </p>
+
+      <h2>Worum es geht</h2>
+      <p>
+        Ein Sprachmodell lokal zu betreiben heißt: Keine Daten verlassen den Rechner, es gibt keine Kosten pro Anfrage und
+        kein Abo. Dafür muss das Modell in den Speicher des Macs passen, und es rechnet langsamer als die großen
+        Cloud-Dienste. Mich interessiert, ob das für ganz normale Aufgaben reicht: einen Text schreiben, eine E-Mail
+        formulieren, Zahlen aus einer Tabelle lesen, Kundenanfragen sortieren.
+      </p>
+
+      <h2>Setup</h2>
+      <table class="spec">
+        <tr><td>Software</td><td>LM Studio 0.4.29 als lokaler Server</td></tr>
+        <tr><td>Hardware</td><td>Mac mini, Apple M5 Pro</td></tr>
+        <tr><td>Steuerung</td><td>eigenes Python-Skript (<code>modelltest.py</code>), schickt jede Aufgabe an jedes Modell und speichert Antwort, Zeit und Token</td></tr>
+        <tr><td>Modelle</td><td>5</td></tr>
+        <tr><td>Aufgaben</td><td>17, in vier Gruppen</td></tr>
+        <tr><td>Durchläufe</td><td>einer pro Modell und Aufgabe</td></tr>
+        <tr><td>Bewertung</td><td>blind, Rang pro Aufgabe (mehr dazu im <a href="welche-antwort-ist-die-beste.html">nächsten Beitrag</a>)</td></tr>
+      </table>
+      <p>
+        LM Studio ist ein kostenloses Programm, mit dem man Sprachmodelle herunterladen und auf dem eigenen Rechner
+        starten kann. Es bietet auch einen kleinen Server an, über den ein Skript Fragen stellen kann. So musste ich nicht
+        85 Mal von Hand kopieren.
+      </p>
+
+      <h3>Die fünf Modelle</h3>
+      <table class="spec">
+        <tr><th>Modell</th><th>Denkt vor der Antwort?</th></tr>
+        <tr><td>Gemma 4 31B</td><td>nein</td></tr>
+        <tr><td>Olmo 3.1 32B Instruct</td><td>nein</td></tr>
+        <tr><td>Qwen3.6 35B (A3B)</td><td>ja</td></tr>
+        <tr><td>Qwen3.8 27B</td><td>ja</td></tr>
+        <tr><td>LFM2.5 24B (A2B)</td><td>ja</td></tr>
+      </table>
+      <p>
+        Zwei Begriffe kurz erklärt. Die Zahl mit „B“ ist die Größe des Modells in Milliarden Parametern, grob gesagt die
+        Zahl der Stellschrauben, die beim Training eingestellt wurden. Steht dahinter noch „A3B“ oder „A2B“, arbeitet bei
+        jedem Wort nur ein kleiner Teil davon mit, hier etwa 3 oder 2 Milliarden. Solche Modelle sind oft deutlich schneller,
+        als ihre Größe vermuten lässt.
+      </p>
+      <p>
+        „Denken“ heißt: Das Modell schreibt vor der eigentlichen Antwort erst einen inneren Gedankengang, den man
+        normalerweise nicht sieht. Das soll die Antwort verbessern, kostet aber Rechenzeit. Wie viel, war eine der
+        spannendsten Fragen dieses Tests.
+      </p>
+
+      <h3>Die 17 Aufgaben</h3>
+      <table class="spec">
+        <tr><th>Gruppe</th><th>Aufgaben</th></tr>
+        <tr><td>Texte (5)</td><td>Sachtext auf Deutsch, Umformulieren, Sachtext auf Englisch, Übersetzung Deutsch–Englisch, Sachtext auf Spanisch</td></tr>
+        <tr><td>Alltag (3)</td><td>kurze E-Mail, Absage in zwei Sprachen, Protokoll aus Stichpunkten</td></tr>
+        <tr><td>Zahlen (5)</td><td>Kennzahlen lesen, Auffälligkeiten und Zusammenhänge finden, Wochenbericht, fehlende Daten erkennen, ein Skript schreiben statt im Kopf zu rechnen. Grundlage: eine CSV-Datei mit <span class="placeholder">Messwerten – Beschreibung klären</span></td></tr>
+        <tr><td>Kundendaten (4)</td><td>Themen ohne Vorgabe finden, jeden Eintrag einer Kategorie zuordnen, einen Trend erkennen, Kurzbericht für die Geschäftsleitung. Grundlage: eine CSV-Datei mit Kundenkontakten <span class="placeholder">echte oder ausgedachte Daten?</span></td></tr>
+      </table>
+
+      <h2>Ergebnis 1: Qualität</h2>
+      <p>
+        Für jede Aufgabe habe ich die fünf Antworten in eine Rangfolge gebracht: Rang 1 ist die beste Antwort, gleich gute
+        Antworten teilen sich einen Rang. Die Tabelle zeigt den Durchschnitt. Kleiner ist besser.
+      </p>
+      <table class="spec">
+        <tr><th>Modell</th><th class="num">Gesamt</th><th class="num">Texte</th><th class="num">Alltag</th><th class="num">Zahlen</th><th class="num">Kunden</th></tr>
+        <tr><td>Qwen3.8 27B</td><td class="num">1,76</td><td class="num">2,2</td><td class="num">1,3</td><td class="num">1,8</td><td class="num">1,5</td></tr>
+        <tr><td>Qwen3.6 35B</td><td class="num">2,18</td><td class="num">2,2</td><td class="num">2,0</td><td class="num">1,6</td><td class="num">3,0</td></tr>
+        <tr><td>Gemma 4 31B</td><td class="num">2,53</td><td class="num">2,4</td><td class="num">2,7</td><td class="num">3,0</td><td class="num">2,0</td></tr>
+        <tr><td>LFM2.5 24B</td><td class="num">4,24</td><td class="num">4,8</td><td class="num">4,3</td><td class="num">4,0</td><td class="num">3,8</td></tr>
+        <tr><td>Olmo 3.1 32B</td><td class="num">4,29</td><td class="num">3,4</td><td class="num">4,7</td><td class="num">4,6</td><td class="num">4,8</td></tr>
+      </table>
+      <p>
+        Drei Modelle liegen eng beieinander, zwei klar dahinter. Qwen3.8 ist im Schnitt am besten, vor allem bei den
+        Alltags- und Kundenaufgaben. Bei den Zahlen liegt Qwen3.6 knapp vorn. Gemma 4 ist bei den Kundendaten stark, bei
+        den Zahlen schwächer. Olmo 3.1 schlägt sich bei reinen Texten noch ordentlich, bei Zahlen und Kundendaten ist es
+        das schwächste Modell.
+      </p>
+      <p>
+        Bei manchen Aufgaben konnte ich nachzählen statt nur zu urteilen. Ein Beispiel: In Aufgabe C2 sollten die Modelle
+        30 Kundeneinträge je einer Kategorie zuordnen. Gemma 4, Qwen3.6 und Qwen3.8 lagen bei allen 30 richtig, LFM2.5 bei 27
+        und Olmo 3.1 nur bei 23.
+      </p>
+
+      <h2>Ergebnis 2: Zeit</h2>
+      <p>
+        Gemessen habe ich die Zeit bis zur fertigen Antwort, bei den denkenden Modellen also inklusive Denken.
+      </p>
+      <figure>
+        <svg viewBox="0 0 680 228" role="img" aria-labelledby="zeit-titel" style="font-family:var(--mono);font-size:13px;border:none">
+        <title id="zeit-titel">Balkendiagramm: Gesamtzeit für 17 Aufgaben. Gemma 4 6,2 Minuten, Qwen3.6 9,6, Olmo 3.1 12,5, LFM2.5 12,8, Qwen3.8 131,1 Minuten.</title>
+        <text x="0" y="16" style="fill:var(--muted)">Modell</text><text x="150" y="16" style="fill:var(--muted)">Minuten für alle 17 Aufgaben</text>
+        <text x="0" y="50" style="fill:var(--fg)">Gemma 4 31B</text>
+        <rect x="150" y="34" width="19.9" height="22" rx="3" style="fill:var(--accent)"/>
+        <text x="177.9" y="50" style="fill:var(--fg)">6,2</text>
+        <text x="0" y="88" style="fill:var(--fg)">Qwen3.6 35B</text>
+        <rect x="150" y="72" width="30.8" height="22" rx="3" style="fill:var(--accent)"/>
+        <text x="188.8" y="88" style="fill:var(--fg)">9,6</text>
+        <text x="0" y="126" style="fill:var(--fg)">Olmo 3.1 32B</text>
+        <rect x="150" y="110" width="40.0" height="22" rx="3" style="fill:var(--accent)"/>
+        <text x="198.0" y="126" style="fill:var(--fg)">12,5</text>
+        <text x="0" y="164" style="fill:var(--fg)">LFM2.5 24B</text>
+        <rect x="150" y="148" width="41.0" height="22" rx="3" style="fill:var(--accent)"/>
+        <text x="199.0" y="164" style="fill:var(--fg)">12,8</text>
+        <text x="0" y="202" style="fill:var(--fg)">Qwen3.8 27B</text>
+        <rect x="150" y="186" width="420.0" height="22" rx="3" style="fill:var(--accent)"/>
+        <text x="578.0" y="202" style="fill:var(--fg)">131,1</text>
+        </svg>
+        <figcaption>Gesamtzeit für alle 17 Aufgaben, ein Lauf pro Modell auf demselben Rechner.</figcaption>
+      </figure>
+      <p>
+        Das muss man zweimal lesen: Qwen3.8 braucht für alles zusammen gut zwei Stunden. Gemma 4 ist nach sechs Minuten
+        fertig. Woher kommt der Unterschied? Die Antworten selbst sind bei allen Modellen ähnlich lang. Den Unterschied
+        macht das Denken.
+      </p>
+      <table class="spec">
+        <tr><th>Modell</th><th class="num">Median je Aufgabe</th><th class="num">Token gesamt</th><th class="num">davon Antwort*</th><th class="num">Anteil Denken</th></tr>
+        <tr><td>Gemma 4 31B</td><td class="num">17 s</td><td class="num">4.772</td><td class="num">4.772</td><td class="num">0 %</td></tr>
+        <tr><td>Qwen3.6 35B</td><td class="num">29 s</td><td class="num">55.847</td><td class="num">5.494</td><td class="num">90 %</td></tr>
+        <tr><td>Olmo 3.1 32B</td><td class="num">17 s</td><td class="num">10.418</td><td class="num">10.418</td><td class="num">0 %</td></tr>
+        <tr><td>LFM2.5 24B</td><td class="num">31 s</td><td class="num">91.572</td><td class="num">7.575</td><td class="num">92 %</td></tr>
+        <tr><td>Qwen3.8 27B</td><td class="num">424 s</td><td class="num">137.082</td><td class="num">5.247</td><td class="num">96 %</td></tr>
+      </table>
+      <p>
+        * Token sind die Wortstücke, in denen ein Sprachmodell liest und schreibt. Wie viele davon zur Antwort gehören,
+        habe ich aus dem Textanteil geschätzt, nicht exakt gemessen.
+      </p>
+      <p>
+        Bei Qwen3.8 gehen 96 Prozent aller Token ins Denken. Pro Aufgabe sind das meist 5 bis 15 Minuten Wartezeit, bei
+        der schwersten Kundenaufgabe (C3) fast 16 Minuten. Qwen3.6 denkt ebenfalls viel, ist aber pro Token so schnell,
+        dass es mit knapp 10 Minuten insgesamt auskommt. Olmo 3.1 denkt gar nicht, schrieb aber bei einer Rechenaufgabe
+        (A1) über 4.000 Token und brauchte dafür 303 Sekunden.
+      </p>
+
+      <h2>Die Modelle im Überblick</h2>
+      <ul>
+        <li><strong>Qwen3.8 27B:</strong> beste Qualität, aber 131 Minuten. Bei einer Aufgabe (A3) hat das Denken das
+          Token-Limit fast aufgebraucht, die Antwort bestand nur noch aus 192 Zeichen.</li>
+        <li><strong>Qwen3.6 35B:</strong> der beste Kompromiss. Vorn bei den Zahlen, knapp 10 Minuten insgesamt.</li>
+        <li><strong>Gemma 4 31B:</strong> das schnellste Modell, ganz ohne Denkphase. Solide in allen Gruppen.</li>
+        <li><strong>LFM2.5 24B:</strong> denkt viel und liegt trotzdem hinten. Das Skript aus Aufgabe A5 stürzte beim
+          Ausführen mit einem Fehler (<code>NameError</code>) ab.</li>
+        <li><strong>Olmo 3.1 32B:</strong> bei Texten brauchbar, bei Zahlen und Kundendaten das schwächste Modell.</li>
+      </ul>
+
+      <h2>Was ich gelernt habe</h2>
+      <p>
+        Denken hilft, aber es ist teuer. Das beste Modell war Qwen3.8, und es hat sich die Qualität mit Wartezeit erkauft:
+        rund 14 Mal so lang wie Qwen3.6 und rund 21 Mal so lang wie Gemma 4. Für eine Frage zwischendurch ist das zu lang.
+        Für eine Aufgabe, die ich abends anstoße und morgens lese, wäre es in Ordnung.
+      </p>
+      <p>
+        Für den Alltag ist in diesem Lauf Qwen3.6 der beste Kompromiss, dicht gefolgt von Gemma 4. Gemma 4 ist die erste Wahl,
+        wenn es schnell gehen soll.
+      </p>
+      <p>
+        Mehr Denken bedeutet aber nicht automatisch besser: LFM2.5 denkt fast so viel wie die Qwen-Modelle und liegt
+        trotzdem weit hinten.
+      </p>
+      <p>
+        Was nicht gut geklappt hat:
+      </p>
+      <ul>
+        <li>Die Token-Limits waren nicht in allen Läufen gleich (8.000, 16.000 oder 32.000). Bei mehreren Antworten hatte das
+          Denken das Limit aufgebraucht, ich musste sie mit höherem Limit nachholen.</li>
+        <li>Die Übersetzungsaufgabe baut auf dem eigenen Sachtext des Modells auf. Jedes Modell hat also einen anderen Text
+          übersetzt, die Ergebnisse sind nicht vergleichbar.</li>
+        <li>Jedes Modell hat jede Aufgabe nur einmal bekommen. Zufällige Ausreißer sind nicht herausgemittelt.</li>
+        <li>Die erste Anfrage nach dem Start eines Modells enthält vermutlich Ladezeit.</li>
+        <li>Die Aufgaben sind klein und auf meinen Alltag zugeschnitten. Über lange Dokumente oder Spezialthemen sagt der Test
+          nichts.</li>
+      </ul>
+
+      <h2>Ausblick</h2>
+      <p>
+        Eine Frage habe ich bisher übergangen: Wer hat eigentlich entschieden, welche Antwort die beste ist? Das war
+        schwieriger als gedacht. Ich habe zuerst selbst bewertet, dann ein zweites Sprachmodell nach festen Kriterien
+        bewerten lassen, und wir waren uns erstaunlich oft nicht einig. Darum geht es im
+        <a href="welche-antwort-ist-die-beste.html">nächsten Beitrag</a>.
+      </p>
+      <nav class="beitrag-nav" aria-label="Weitere Beiträge">
+        <a href="zwei-maenner-heiraten.html">← Zwei Männer heiraten, und die KI bringt eine Braut mit</a>
+        <a href="../index.html">Alle Beiträge</a>
+        <a href="welche-antwort-ist-die-beste.html">Welche Antwort ist die beste? →</a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site">
+    <a href="../impressum.html">Impressum</a>
+    <a href="../impressum.html#datenschutz">Datenschutz</a>
+    <a href="../ueber-mich.html">Über mich</a>
+    <a href="../feed.xml">RSS</a>
+    <span>© 2026 Paul Jaekel</span>
+    <span class="ki-hinweis">Texte entstehen mit Unterstützung von KI und werden von mir geprüft. Bilder in Beiträgen sind KI-generiert, sofern nicht anders angegeben. <a href="../impressum.html#ki">Mehr dazu</a></span>
+  </footer>
+
+</div>
+</body>
+</html>

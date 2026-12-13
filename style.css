@@ -174,7 +174,7 @@ footer.site .ki-hinweis a { margin-right: 0; }
 
 /* Vergleichstabellen in Beiträgen */
 .spec th { text-align: left; font-weight: 500; color: var(--muted); padding: 0.45rem 0; }
-.spec td.num, .spec th.num { text-align: right; }
+.spec td.num, .spec th.num { text-align: right; padding-left: 0.6rem; }
 
 /* Newsletter Blickweite */
 .nl-kopf { display: flex; align-items: center; gap: 1.25rem; margin-bottom: 1rem; }

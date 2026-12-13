@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Welche Antwort ist die beste? Texte bewerten ist schwerer als gedacht – Paul Jaekel</title>
+  <meta name="description" content="Ich habe die Antworten von fünf lokalen Sprachmodellen blind bewertet, dann Claude nach festen Kriterien. Wir waren uns kaum einig. Was das über KI-Tests verrät.">
+  <link rel="canonical" href="https://paul-jaekel.de/posts/welche-antwort-ist-die-beste">
+  <meta property="og:type" content="article">
+  <meta property="og:site_name" content="Paul Jaekel – Lokale KI im Selbstversuch">
+  <meta property="og:locale" content="de_DE">
+  <meta property="og:title" content="Welche Antwort ist die beste? Texte bewerten ist schwerer als gedacht">
+  <meta property="og:description" content="Ich habe die Antworten von fünf lokalen Sprachmodellen blind bewertet, dann Claude nach festen Kriterien. Wir waren uns kaum einig. Was das über KI-Tests verrät.">
+  <meta property="og:url" content="https://paul-jaekel.de/posts/welche-antwort-ist-die-beste">
+  <meta property="og:image" content="https://paul-jaekel.de/img/og-paul-jaekel.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Paul Jaekel – Lokale KI im Selbstversuch">
+  <meta name="twitter:card" content="summary_large_image">
+  <meta name="theme-color" content="#fbfcfa" media="(prefers-color-scheme: light)">
+  <meta name="theme-color" content="#0e1411" media="(prefers-color-scheme: dark)">
+  <link rel="stylesheet" href="../style.css">
+  <link rel="icon" href="../favicon.ico?v=2" sizes="any">
+  <link rel="icon" href="../favicon-32.png?v=2" type="image/png" sizes="32x32">
+  <link rel="icon" href="../favicon.svg?v=2" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="../apple-touch-icon.png?v=2">
+  <link rel="alternate" type="application/rss+xml" title="Paul Jaekel – Beiträge" href="../feed.xml">
+  <link rel="alternate" type="application/rss+xml" title="Blickweite – KI-Woche" href="../newsletter/feed.xml">
+</head>
+<body>
+<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+<div class="wrap">
+
+  <header class="site">
+    <a class="brand" href="../index.html"><span class="prompt">~/paul $</span> lokale-ki<span class="cursor"></span></a>
+    <nav aria-label="Hauptmenü">
+      <a href="../index.html" aria-current="page">Beiträge</a>
+      <a href="../newsletter/index.html">Newsletter</a>
+    </nav>
+  </header>
+
+  <main id="inhalt">
+    <article>
+      <span class="tag">LLM lokal</span>
+      <h1>Welche Antwort ist die beste? Texte bewerten ist schwerer als gedacht</h1>
+      <div class="meta"><span class="placeholder">Datum folgt</span> · Lesezeit ca. 5 Min.</div>
+
+      <p class="lead">
+        Im <a href="fuenf-sprachmodelle-im-alltagstest.html">letzten Beitrag</a> habe ich fünf lokale Sprachmodelle verglichen und eine Rangliste
+        gezeigt. Wie diese Rangliste entstanden ist, war fast spannender als das Ergebnis. Denn bei Texten zu sagen, welche
+        Antwort die beste ist, war viel schwieriger, als ich erwartet hatte.
+      </p>
+
+      <h2>Worum es geht</h2>
+      <p>
+        Bei Bildern sehe ich sofort, ob auf dem Schild ein Tippfehler steht. Bei Texten ist das anders: Ist die kürzere
+        E-Mail besser oder die freundlichere? Der Sachtext mit mehr Fakten oder der verständlichere? Ich wollte wissen, wie
+        fair man fünf Antworten auf dieselbe Aufgabe vergleichen kann, und ob eine zweite KI dabei hilft.
+      </p>
+
+      <h2>Setup</h2>
+      <table class="spec">
+        <tr><td>Antworten</td><td>5 Modelle × 17 Aufgaben, aus dem <a href="fuenf-sprachmodelle-im-alltagstest.html">Alltagstest</a></td></tr>
+        <tr><td>Anonymisierung</td><td>pro Aufgabe Buchstaben A bis E, Zuordnung in einer versiegelten Schlüsseldatei</td></tr>
+        <tr><td>Handbewertung</td><td>ich, die 5 Textaufgaben, blind</td></tr>
+        <tr><td>Kriterienbewertung</td><td>Claude, alle 17 Aufgaben, blind, nach festen Kriterien</td></tr>
+        <tr><td>Kontrollwerte</td><td>für die Zahlen- und Kundenaufgaben, aus den Rohdaten berechnet</td></tr>
+        <tr><td>Maß</td><td>Rang pro Aufgabe (1 = beste), gleich gute Antworten teilen sich einen Rang</td></tr>
+      </table>
+      <p>
+        „Blind“ heißt: Beim Bewerten war nicht zu sehen, welches Modell welche Antwort geschrieben hat. So kann ich ein
+        Modell, das ich schon mag, nicht unbewusst bevorzugen. Erst nach der Bewertung habe ich den Schlüssel geöffnet.
+      </p>
+
+      <h2>Ergebnis 1: Wo man nachzählen kann, ist es einfach</h2>
+      <p>
+        Bei den Zahlen- und Kundenaufgaben gab es feste Kontrollwerte. Ich habe vorab aus den Rohdaten ausgerechnet, was
+        herauskommen muss, und konnte die Antworten dagegen prüfen. Zwei Beispiele:
+      </p>
+      <ul>
+        <li>In Aufgabe C2 sollten 30 Kundeneinträge je einer Kategorie zugeordnet werden. Gemma 4, Qwen3.6 und Qwen3.8 lagen
+          bei allen 30 richtig, LFM2.5 bei 27, Olmo 3.1 bei 23.</li>
+        <li>In Aufgabe A5 sollten die Modelle ein kleines Skript schreiben, statt im Kopf zu rechnen. Vier Skripte liefen und
+          rechneten richtig. Das von LFM2.5 brach mit einem Fehler (<code>NameError</code>) ab.</li>
+      </ul>
+      <p>
+        Hier gibt es wenig zu diskutieren: richtig ist richtig.
+      </p>
+
+      <h2>Ergebnis 2: Bei Texten waren wir uns kaum einig</h2>
+      <p>
+        Bei den Textaufgaben gibt es keinen Kontrollwert. Ich habe die ersten fünf Aufgaben selbst bewertet und gemerkt, wie
+        schwer das ist. Der Vergleich fiel mir schwer, und ich konnte nicht eindeutig festlegen, nach welchen Kriterien
+        ich eigentlich urteile.
+      </p>
+      <p>
+        Deshalb habe ich anschließend Claude alle 17 Aufgaben bewerten lassen, nach festen Kriterien und ebenfalls blind.
+        Auf den fünf Textaufgaben kann ich beide Bewertungen direkt vergleichen:
+      </p>
+      <table class="spec">
+        <tr><th>Modell</th><th class="num">Ø Rang ich</th><th class="num">Ø Rang Claude</th></tr>
+        <tr><td>Gemma 4 31B</td><td class="num">1,6</td><td class="num">2,4</td></tr>
+        <tr><td>Qwen3.8 27B</td><td class="num">2,8</td><td class="num">2,2</td></tr>
+        <tr><td>Qwen3.6 35B</td><td class="num">3,4</td><td class="num">2,2</td></tr>
+        <tr><td>LFM2.5 24B</td><td class="num">3,4</td><td class="num">4,8</td></tr>
+        <tr><td>Olmo 3.1 32B</td><td class="num">3,8</td><td class="num">3,4</td></tr>
+      </table>
+      <p>
+        Bei mir lag Gemma 4 klar vorn, bei Claude im Mittelfeld. LFM2.5 war für mich Durchschnitt, für Claude das
+        schwächste Modell. Um das in einer Zahl auszudrücken, habe ich die Rangkorrelation berechnet. Sie misst, wie
+        ähnlich zwei Rangfolgen sind: 1 heißt gleiche Reihenfolge, 0 heißt kein Zusammenhang. Pro Aufgabe lag sie im
+        Schnitt bei etwa 0,2. Das ist eine schwache Übereinstimmung.
+      </p>
+      <p>
+        Einig waren wir uns vor allem bei den klaren Ausreißern, also bei sehr guten oder deutlich schwachen Antworten. In
+        der Mitte, wo die Antworten ähnlich gut waren, gingen die Urteile auseinander.
+      </p>
+
+      <h2>Ergebnis 3: Wenn eine KI die andere bewertet</h2>
+      <p>
+        Für die Rangliste im letzten Beitrag habe ich die Kriterienbewertung von Claude genommen, weil sie alle 17 Aufgaben
+        abdeckt und nach denselben Regeln vorgeht. Neutral ist sie trotzdem nicht. Claude ist selbst ein Sprachmodell und
+        hat eigene Vorlieben bei Stil und Aufbau. Eine Antwort, die so klingt, wie Claude selbst schreiben würde, hat
+        möglicherweise einen Vorteil.
+      </p>
+      <p>
+        Meine eigene Bewertung ist aber auch nicht neutral. Sie ist nur auf eine andere Art persönlich.
+      </p>
+
+      <h2>Was ich gelernt habe</h2>
+      <ul>
+        <li>Wo es eine richtige Antwort gibt, lässt sich fair vergleichen. Kontrollwerte vorab auszurechnen hat sich gelohnt.</li>
+        <li>Bei Texten gibt es kein objektives „bestes“. Zwei Bewerter, hier ein Mensch und eine KI, kommen in der Mitte zu
+          unterschiedlichen Ergebnissen. Das ist selbst ein Ergebnis des Tests.</li>
+        <li>Die Blindbewertung war die Mühe wert. Ohne sie hätte ich nie gemerkt, dass ich Gemma 4 bei Texten besser finde,
+          als es die Kriterien sagen.</li>
+        <li>Eine Rangliste mit zwei Nachkommastellen sieht genauer aus, als sie ist. Bei nur einem Lauf und einer schwachen
+          Übereinstimmung der Bewerter sollte man kleine Abstände nicht ernst nehmen.</li>
+      </ul>
+      <p>
+        Was nicht gut geklappt hat: Meine Kriterien standen nicht vorher fest. Und gleich gute Antworten haben sich einen
+        Rang geteilt, das glättet die Durchschnitte.
+      </p>
+
+      <h2>Ausblick</h2>
+      <p>
+        Für den nächsten Lauf nehme ich mir einiges vor:
+      </p>
+      <ul>
+        <li>ein einheitliches Token-Limit für alle Modelle,</li>
+        <li>mehrere Durchläufe je Aufgabe, um Zufallsschwankungen zu sehen,</li>
+        <li>die Übersetzung so neu aufsetzen, dass alle Modelle denselben Text übersetzen,</li>
+        <li>Qwen3.6 und Qwen3.8 jeweils mit und ohne Denken vergleichen,</li>
+        <li>ein sechstes Modell dazunehmen,</li>
+        <li>und mehr praxisnahe Aufgaben wie Angebote, Newsletter oder Social-Media-Posts, die sich maschinell prüfen lassen,
+          statt nur nach Bauchgefühl.</li>
+      </ul>
+      <p>
+        Am meisten interessiert mich der Vergleich mit und ohne Denken. Wenn Qwen3.8 ohne Denkphase fast so gut ist, wäre
+        es plötzlich auch für den Alltag schnell genug.
+      </p>
+      <nav class="beitrag-nav" aria-label="Weitere Beiträge">
+        <a href="fuenf-sprachmodelle-im-alltagstest.html">← Denken kostet Zeit: Fünf lokale Sprachmodelle im Alltagstest</a>
+        <a href="../index.html">Alle Beiträge</a>
+      </nav>
+    </article>
+  </main>
+
+  <footer class="site">
+    <a href="../impressum.html">Impressum</a>
+    <a href="../impressum.html#datenschutz">Datenschutz</a>
+    <a href="../ueber-mich.html">Über mich</a>
+    <a href="../feed.xml">RSS</a>
+    <span>© 2026 Paul Jaekel</span>
+    <span class="ki-hinweis">Texte entstehen mit Unterstützung von KI und werden von mir geprüft. Bilder in Beiträgen sind KI-generiert, sofern nicht anders angegeben. <a href="../impressum.html#ki">Mehr dazu</a></span>
+  </footer>
+
+</div>
+</body>
+</html>
