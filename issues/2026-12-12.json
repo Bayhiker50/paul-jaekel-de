@@ -1,0 +1,167 @@
+{
+  "start": "2026-12-12",
+  "published": "2026-12-19",
+  "week": "KI-Woche vom 12. bis 18. Dezember 2026",
+  "intro": "Diese Ausgabe bringt 20 Meldungen aus Europa (6), den USA (6) und dem Rest der Welt (8: Brasilien, Kenia und Tansania, Ghana, China, Indien und Südkorea), dazu sechs technische Neuerscheinungen.",
+  "chart": {
+    "alt": "Balkendiagramm: Stellenanzeigen für KI-Fachkräfte 2026 – China 120.000, USA 107.000, Indien 37.300 (Quelle: CBRE).",
+    "text": "Das Diagramm zeigt, wie viele Stellenanzeigen für KI-Fachkräfte es 2026 laut CBRE in China, den USA und Indien gab; die Meldung dazu steht im Abschnitt „Rest der Welt“."
+  },
+  "karte_alt": "Kachelkarte: Woher die 20 Meldungen kommen – Nordamerika 6, Lateinamerika 2, Europa 6, Afrika 2, Nahost 0, Südasien 1, Ostasien 3, Südostasien und Ozeanien 0.",
+  "sections": [
+    {
+      "title": "Europa",
+      "items": [
+        {
+          "cat": "gesellschaft",
+          "title": "Deutschland: BGH lässt EuGH klären, ob Fotos für KI-Trainingsdaten genutzt werden dürfen",
+          "text": "Im Streit des Fotografen Robert Kneschke mit dem Hamburger Verein LAION, der einen offenen Datensatz mit 5,85 Milliarden Bild-Text-Paaren anbietet, hat der Bundesgerichtshof am 17. Dezember das Verfahren ausgesetzt und dem Europäischen Gerichtshof Fragen vorgelegt. Geklärt werden soll unter anderem, ob der automatische Abgleich von Bild und Bildbeschreibung als Text- und Data-Mining gilt und wie ein wirksamer, maschinenlesbarer Nutzungsvorbehalt aussehen muss.",
+          "sources": [["beck-aktuell, 17.12.", "https://www.beck-aktuell.de/heute-im-recht/rechtsprechung/bgh-izr28125-vorlagefrage-eugh-data-mining-ki-training-2026-12-17"]]
+        },
+        {
+          "cat": "recht",
+          "title": "Deutschland: Kabinett will KI in Behörden rechtlich absichern",
+          "text": "Der vom Bundeskabinett beschlossene Entwurf zur Reform des Verwaltungsverfahrensgesetzes erlaubt KI ausdrücklich für unterstützende Aufgaben wie die Vorprüfung von Unterlagen oder das Ordnen von Akten; entscheiden soll weiterhin ein Mensch. Vollautomatisierte Bescheide sollen ab 2028 grundsätzlich nur möglich sein, wenn sie ausschließlich begünstigen, abgesichert durch Kennzeichnung, Risikomanagement und menschliche Aufsicht.",
+          "sources": [["move-online, 18.12.", "https://www.move-online.de/k21-meldungen/mehr-spielraum-fuer-ki-in-behoerden/"]]
+        },
+        {
+          "cat": "bildung",
+          "title": "Kiel und Lübeck: Uniklinik erprobt KI-Assistenten für Arztbriefe",
+          "text": "Das Universitätsklinikum Schleswig-Holstein testet seit Oktober in einer sechsmonatigen Pilotphase einen Assistenten auf Basis von Googles Gemini, der aus Stichpunkten und Befunden Entlassbriefe entwirft und lange Vorbefunde zusammenfasst. Die Patientendaten bleiben laut Klinik in einer geschützten EU-Umgebung und werden nicht zum Training genutzt; Ärztinnen und Ärzte prüfen jedes Ergebnis, die Landesdatenschutzbehörde hat das Projekt beraten.",
+          "sources": [["idw / UKSH, 17.12.", "https://nachrichten.idw-online.de/2026/12/17/uksh-und-google-cloud-setzen-digitalen-meilenstein-ki-assistent-entlastet-aerztinnen-und-aerzte"]]
+        },
+        {
+          "cat": "umwelt",
+          "title": "Frankreich: Staat bürgt erstmals für ein KI-Rechenzentrum",
+          "text": "Mistral AI hat 229 Millionen Euro Bankkredit für mehr Rechenkapazität in Les Ulis südlich von Paris erhalten. Der Staat sichert die Hälfte davon, 114,5 Millionen Euro, über seine Garantie für strategische Projekte ab, die damit zum ersten Mal für ein KI-Vorhaben genutzt wird.",
+          "sources": [["Journal du Net, 16.12.", "https://www.journaldunet.com/en/1560497-mistral-ai-secures-229-million-in-funding-with-french-state-support/"]]
+        },
+        {
+          "cat": "wirtschaft",
+          "title": "Großbritannien: Regierung erklärt KI zur Grundlage von Wirtschaft und Verwaltung",
+          "text": "Premierminister Andy Burnham kündigte am 15. Dezember an, sein Zehnjahresplan „Plan for Britain“ werde KI in allen öffentlichen Diensten einsetzen und in jedem Landesteil ein KI-Cluster aufbauen. Als Leitplanken nennt die Regierung menschliche Kontrolle, Transparenz, unabhängige Überprüfung und den Schutz vor Missbrauch.",
+          "sources": [["GOV.UK, 15.12.", "https://www.gov.uk/government/news/prime-minister-plan-for-britain-will-treat-ai-as-foundational-to-the-economy"]]
+        },
+        {
+          "cat": "recht",
+          "title": "Europa: Mehrheit würde schwächere KI unter nationaler Kontrolle vorziehen",
+          "text": "In einer Umfrage der Seismic Foundation in Deutschland, Frankreich, Großbritannien, Spanien und den Niederlanden wählten 74 bis 79 % eine weniger fortgeschrittene KI unter Kontrolle des eigenen Landes statt der fortschrittlichsten aus den USA oder China. Zugleich trauen in vier der Länder nur 18 bis 21 % ihrer Regierung zu, KI verantwortungsvoll zu entwickeln.",
+          "sources": [["Reuters, 16.12.", "https://www.yahoo.com/news/articles/europeans-willing-trade-ai-performance-063059506.html"]]
+        }
+      ]
+    },
+    {
+      "title": "USA",
+      "items": [
+        {
+          "cat": "sicherheit",
+          "title": "USA: Vier Bundesstaaten klagen gegen KI-Labore und fordern Prüfung vor jedem neuen Modell",
+          "text": "Die Generalstaatsanwälte von Rhode Island, Kentucky, New Mexico und New Hampshire verlangen vor einem Bundesgericht, dass OpenAI, Anthropic, Google, Meta, SpaceX sowie Alibaba, DeepSeek, Moonshot AI und Z.ai neue Hochrisikomodelle erst nach unabhängiger Sicherheitsprüfung herausbringen und mindestens 10 % ihrer Rechenleistung in Sicherheitsforschung stecken. Ehemalige Forschende werfen den Firmen unter Eid aufgeweichte Sicherheitsregeln vor; Anthropic befürwortet gesetzlich vorgeschriebene unabhängige Prüfungen, lehnt die Klage aber ab.",
+          "sources": [["TechCrunch, 16.12.", "https://techcrunch.com/2026/12/16/state-ags-say-they-dont-need-new-laws-to-rein-in-frontier-ai/"]]
+        },
+        {
+          "cat": "bildung",
+          "title": "USA: Google zahlt 1 Milliarde Dollar wegen Gemini für Kinder",
+          "text": "Google hat sich mit der Handelsbehörde FTC geeinigt, die dem Konzern vorwarf, Gemini ohne Zustimmung der Eltern für unter 13-Jährige freigeschaltet zu haben; es ist die bislang höchste Strafe nach dem US-Kinderdatenschutzgesetz COPPA. Schulen und Eltern sollen künftig eine Google-Suche ohne KI-Übersichten und KI-Modus wählen können.",
+          "sources": [["Fortune, 16.12.", "https://fortune.com/2026/12/16/what-is-the-google-ftc-1-billion-settlement-coppa-gemini-ai-mode-schools/"], ["Google, 16.12.", "https://blog.google/products-and-platforms/products/education/ai-products-controls/"]]
+        },
+        {
+          "cat": "wirtschaft",
+          "title": "USA: OpenAI findet nicht genug Geldgeber für seine neue Runde",
+          "text": "OpenAI sucht bis zu 20 Milliarden Dollar bei einer Bewertung von 1,25 Billionen, hat nach Angaben eines Investors aber erst 11 Milliarden zusammen. Als Gründe nennen Investoren und frühere Beschäftigte schwächere Umsätze im vierten Quartal, hohen Mittelabfluss und den Vergleich mit der inzwischen börsennotierten Konkurrentin Anthropic.",
+          "sources": [["Fortune, 16.12.", "https://fortune.com/2026/12/16/openai-struggles-to-close-funding-round-investors-anthropic-ipo/"]]
+        },
+        {
+          "cat": "umwelt",
+          "title": "Florida: Trump stellt Xi mehr Chip-Exporte in Aussicht",
+          "text": "Nach dem G20-Gipfel in Doral vereinbarten Donald Trump und Xi Jinping am 15. Dezember laut chinesischem Außenministerium eine Zusammenarbeit bei Halbleitern; Trump habe gesagt, die USA seien bereit, mehr Chips nach China zu liefern. Welche Chips gemeint sind, blieb offen, eine Stellungnahme des Weißen Hauses gab es zunächst nicht.",
+          "sources": [["CNN, 16.12.", "https://keyt.com/news/national-world/cnn-world/2026/12/16/trump-told-xi-he-was-willing-to-export-more-chips-to-china-beijings-foreign-ministry-says/"]]
+        },
+        {
+          "cat": "bildung",
+          "title": "USA: Anthropic stellt KI-erzeugte Biologie-Hypothesen zur Prüfung frei",
+          "text": "Mit „Claude Conjectures“ veröffentlichte Anthropic am 17. Dezember einen offenen Katalog von mehreren Hundert Vermutungen, die Claude-Agenten aus öffentlichen Genomdaten abgeleitet und Fachleute anschließend ausgewählt haben. Labore, die eine Vermutung experimentell prüfen, erhalten je 120.000 Dollar plus Rechenguthaben; insgesamt stellt das Unternehmen bis zu 100 Millionen Dollar bereit.",
+          "sources": [["Anthropic, 17.12.", "https://www.anthropic.com/conjectures"]]
+        },
+        {
+          "cat": "gesellschaft",
+          "title": "USA: New York Times lizenziert ihren Journalismus an Google",
+          "text": "Die Zeitung hat am 15. Dezember eine mehrjährige Vereinbarung geschlossen, nach der Google ihre Inhalte in KI-Produkten nutzen darf; finanzielle Details wurden nicht genannt. Es ist nach Amazon der zweite KI-Lizenzvertrag des Verlags, der parallel weiter gegen OpenAI und Microsoft klagt.",
+          "sources": [["iTech Post, 16.12.", "https://www.itechpost.com/articles/238052/20261216/new-york-times-secures-google-ai-licensing-deal-new-content-partnership.htm"]]
+        }
+      ]
+    },
+    {
+      "title": "Rest der Welt",
+      "items": [
+        {
+          "cat": "recht",
+          "title": "Brasilien: Abgeordnetenhaus bringt KI-Gesetz auf die Überholspur",
+          "text": "Die Câmara dos Deputados stimmte am 16. Dezember mit 298 zu 154 Stimmen für die Dringlichkeit des Gesetzentwurfs PL 2338/2023, der KI-Systeme nach Risiko einstuft; der Text kann nun ohne Umweg über den Sonderausschuss direkt im Plenum abgestimmt werden. Der Softwareverband ABES schickte den Abgeordneten 16 Änderungsvorschläge, unter anderem zur Vergütung für Werke im KI-Training.",
+          "sources": [["Jornal do Comércio, 16.12.", "https://www.jornaldocomercio.com/politica/2026/12/1274316-camara-aprova-urgencia-para-o-projeto-de-lei-que-regulamenta-inteligencia-artificial-no-brasil.html"], ["DPL News, 17.12.", "https://dplnews.com/abes-propone-enmiendas-marco-legal-ia-brasil/"]]
+        },
+        {
+          "cat": "gesellschaft",
+          "title": "Brasilien: Nationalbibliothek soll eine brasilianische KI mittrainieren",
+          "text": "Die Nationalbibliothek, der Inlandsgeheimdienst Abin und das Rechenzentrum LNCC wollen laut einer Absichtserklärung mehr als 3 Millionen frei zugängliche Dokumente, darunter über 8.000 digitalisierte Zeitschriftentitel, für ein eigenes Sprachmodell nutzen. Kulturministerin Margareth Menezes nannte das einen Schritt zur digitalen Souveränität.",
+          "sources": [["Agência Brasil, 16.12.", "https://agenciabrasil.ebc.com.br/economia/noticia/2026-12/acervo-da-biblioteca-nacional-sera-usado-para-criar-ia-brasileira"]]
+        },
+        {
+          "cat": "gesellschaft",
+          "title": "Nairobi: Fachleute fordern Kiswahili als Ankersprache Afrikas für KI",
+          "text": "Auf dem UN-Internet-Governance-Forum warben Fachleute aus Tansania am 15. Dezember dafür, dass Afrika mit seinen mehr als 2.000 Sprachen Kiswahili auf digitalen Plattformen durchsetzt: Manche Sprachen mit nur 200.000 Sprechenden würden unterstützt, Kiswahili mit über 500 Millionen nicht. Tansanias offenes Sprachmodell Jamii nutzt bereits einen Kiswahili-Korpus von mehr als 60 Millionen Wörtern.",
+          "sources": [["The Chanzo, 16.12.", "https://thechanzo.com/2026/12/16/africas-2000-languages-and-a-call-for-linguistic-justice-in-the-ai-era-igf-2026-panel-backs-kiswahili-as-frontrunner"]]
+        },
+        {
+          "cat": "recht",
+          "title": "Ghana: Abgeordneter fordert Geld statt nur Strategiepapiere",
+          "text": "Abed-Nego Bandim, Vorsitzender des Kommunikationsausschusses im ghanaischen Parlament, mahnte am 16. Dezember beim Forum in Nairobi, Parlamente müssten für nationale KI-Strategien feste Budgetlinien und messbare Ziele durchsetzen. Um ländliche Mobilfunkstandorte in Ghana auf 4G umzurüsten, seien mehr als 1 Milliarde Cedi nötig, eingeplant seien 45 Millionen.",
+          "sources": [["MyJoyOnline, 17.12.", "https://www.myjoyonline.com/african-parliaments-must-demand-funding-for-national-ai-strategies-bandim/"]]
+        },
+        {
+          "cat": "wirtschaft",
+          "title": "China: Apple Intelligence startet mit Alibabas Qwen",
+          "text": "Seit dem 15. Dezember sind Apples KI-Funktionen auch in Festlandchina verfügbar; Alibabas Modell Qwen übernimmt dort ausgewählte Anfragen in Siri, den Schreibwerkzeugen und der visuellen Bilderkennung. Die neueren, auf der WWDC 2026 vorgestellten Siri-Funktionen fehlen in China vorerst.",
+          "sources": [["iClarified, 15.12.", "https://www.iclarified.com/104451/apple-intelligence-launches-in-china-with-alibabas-qwen"]]
+        },
+        {
+          "cat": "wirtschaft",
+          "title": "China: Mehr KI-Stellenanzeigen als in den USA",
+          "text": "Laut dem Tech-Talent-Bericht des Dienstleisters CBRE gab es in China 2026 rund 120.000 Stellenanzeigen für KI-Fachkräfte, in den USA 107.000 und in Indien 37.300. Gemessen an den vorhandenen KI-Fachkräften entspricht das in China 19,4 %, in den USA 16,3 % und in Indien 5,1 %.",
+          "sources": [["SCMP, 17.12.", "https://www.scmp.com/business/article/3378415/ai-drives-office-demand-chinas-tech-hubs-only-certain-districts"]]
+        },
+        {
+          "cat": "bildung",
+          "title": "Indien: KI-gestützte Mundkrebs-Früherkennung erreicht 80.000 Menschen",
+          "text": "Eine Screening-Initiative des Indian Institute of Science in Bengaluru, die Mundaufnahmen mithilfe von KI auf verdächtige Veränderungen prüft, hat laut The Hindu inzwischen 80.000 Menschen in Indien erreicht. Mundkrebs wird in Indien häufig erst spät erkannt, weil Fachärztinnen und Fachärzte auf dem Land fehlen.",
+          "sources": [["The Hindu, 17.12.", "https://www.thehindu.com/news/national/karnataka/iiscs-ai-enabled-oral-cancer-screening-initiative-reaches-80000-people-across-india/article71827377.ece"]]
+        },
+        {
+          "cat": "sicherheit",
+          "title": "Südkorea: Haftstrafe für 1.141 Deepfakes bestätigt",
+          "text": "Ein Berufungsgericht in Seoul bestätigte am 15. Dezember 18 Monate Haft für einen Doktoranden, der pornografische Deepfakes von sieben Menschen erstellt hatte, darunter Kolleginnen aus seinem Labor. In Südkorea ist schon das Erstellen ohne Einwilligung strafbar; das Gericht ordnete zudem eine Therapie und ein fünfjähriges Arbeitsverbot in Einrichtungen für Kinder und Menschen mit Behinderung an.",
+          "sources": [["IBTimes UK, 16.12.", "https://www.ibtimes.co.uk/seoul-court-upholds-sentence-pornographic-deepfakes-1839005"]]
+        }
+      ]
+    }
+  ],
+  "releases": [
+    {"who": "OpenAI (USA)", "what": "Mathe-Manuskripte (12.12.)", "text": "zwölf von einem internen Modell verfasste Manuskripte mit behaupteten Beweisen, etwa zur erweiterten Riemann-Vermutung, samt Lean-Dateien zur Prüfung; für die Mathematik, die solche Beweise jetzt nachprüfen muss.", "url": "https://the-decoder.com/math-professor-calls-openais-new-extended-riemann-hypothesis-proof-a-psychedelic-dream-conjured-up-by-a-superhuman-ai/"},
+    {"who": "DeepSeek (China)", "what": "V4.1-Flash-1214 (14.12.)", "text": "offenes Modell unter MIT-Lizenz, laut DeepSeek gemeinsam auf Nvidia- und Huawei-Ascend-Chips trainiert, mit parallelen Werkzeugaufrufen für schnellere Agentenaufgaben; für alle, die offene Modelle selbst betreiben.", "url": "https://thenextweb.com/news/deepseek-huawei-nvidia-chips-v4-1-flash-1214"},
+    {"who": "OpenAI (USA)", "what": "Skydive für ChatGPT auf dem Mac (14.12.)", "text": "Modus, der anhand eines Live-Bilds des Bildschirms selbst klickt und tippt, laut OpenAI deutlich schneller als die bisherige Computersteuerung; zunächst nur für Pro-Kunden außerhalb von EWR, Großbritannien und der Schweiz.", "url": "https://openai.com/index/meet-skydive/"},
+    {"who": "Google DeepMind (USA)", "what": "Gemini Titanium (16.12.)", "text": "Cybersicherheitsmodell nur für geprüfte Partner, vorgestellt von Raluca Ada Popa; fünf Testteams fanden damit in 48 Stunden mehr als 100 bislang unbekannte Sicherheitslücken; für Betreiber kritischer Infrastruktur.", "url": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-titanium-frontier-cyber-defense/"},
+    {"who": "Mistral AI (Frankreich)", "what": "Mistral 5 Flash und Nano, Vorschau (17.12.)", "text": "offene Modelle mit 422 bzw. 95 Milliarden Parametern, davon 24 bzw. 7 Milliarden aktiv, gemeinsam mit Nvidia entwickelt; für Unternehmen, die europäische Modelle selbst hosten wollen.", "url": "https://vectorwire.ai/article/mistral-ai-previews-mistral-5-flash-and-nano-open-weight-models-built-with-nvidi-e2046d"},
+    {"who": "Google (USA)", "what": "EmbeddingGemma for Biomedicine (18.12.)", "text": "offenes Modell zum Durchsuchen medizinischer Bilder, Akten und Zelldaten, kleine Varianten unter 200 MB laufen offline; für Gesundheitsanwendungen, die Daten im Haus behalten müssen.", "url": "https://blog.google/innovation-and-ai/technology/health/embeddinggemma-biomed/"}
+  ],
+  "tone": {
+    "works": 6,
+    "evolving": 9,
+    "stuck": 5,
+    "note": "Ziel ist etwa ein Drittel je Ton; diese Woche liegt „entwickelt sich“ mit 9 Meldungen darüber, „funktioniert“ (6) und „hakt“ (5) darunter. Die Zuordnung ist eine Einordnung der Redaktion."
+  },
+  "notes": [
+    "Fehlende Perspektiven: Aus Nahost, Südostasien und Ozeanien gibt es diese Woche keine Meldung, aus Lateinamerika nur Brasilien (Mexikos neuer KI-Gesetzentwurf im Senat vom 10. Dezember lag knapp vor dem Zeitfenster; Ecuadors digitale Bildungsagenda und eine Umfrage zu Stellenabbau in Costa Rica fanden keinen Platz). Europa ist mit sechs Meldungen schwächer vertreten als sonst, eine europäische Sicherheitsmeldung fehlt. Zu Inklusion (Menschen mit Behinderung, Ältere), unsichtbarer Arbeit (Datenbeschrifter, Moderatoren) und Widerstand gegen Rechenzentren vor Ort fand sich im Zeitfenster nichts Belastbares; auch zu Eva Gengler und Inga Strümke wurden keine neuen Beiträge gefunden.",
+    "Nicht beim Original im Volltext geprüft: Die Meldung zur Mundkrebs-Früherkennung in Indien stützt sich nur auf Überschrift und Verzeichniseinträge, weil The Hindu nicht abrufbar war; Mistral 5 auf eine Zusammenfassung von Vector Wire, EmbeddingGemma auf eine Zusammenfassung von The Neuron. Die Chip-Zusage beruht allein auf der chinesischen Darstellung; die OpenAI-Umsatzzahlen hinter dem Fortune-Bericht stammen aus internen Unterlagen, die OpenAI nicht bestätigt hat. Der britische „Plan for Britain“ lag nur als Vorankündigung vom 15. Dezember vor, das genaue Kabinettsdatum des deutschen Entwurfs nennt die Quelle nicht, und der Text des brasilianischen Gesetzes ist noch nicht öffentlich. Herstellerangaben (OpenAI, DeepSeek, Google, Mistral, Anthropic) wurden nicht unabhängig überprüft.",
+    "Diese Ausgabe berichtet mehrfach über Anthropic. Der Newsletter wird mit Claude erstellt, einem Modell von Anthropic."
+  ]
+}
