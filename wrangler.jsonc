@@ -1,11 +1,21 @@
-// Einstellungen für Cloudflare (Workers mit statischen Dateien).
+// Einstellungen für Cloudflare (Worker mit statischen Dateien und Kontaktformular).
 // not_found_handling: Bei unbekannten Adressen wird 404.html angezeigt.
+// send_email: Versand des Kontaktformulars an Pauls Postfach (Adresse muss in Cloudflare Email Routing bestätigt sein).
 {
   "name": "paul-jaekel-de",
+  "main": "worker.js",
   "compatibility_date": "2026-12-08",
   "assets": {
     "directory": ".",
+    "binding": "ASSETS",
     "not_found_handling": "404-page",
     "html_handling": "auto-trailing-slash"
+  },
+  "send_email": [
+    { "name": "EMAIL", "destination_address": "pauljaekel@gmail.com" }
+  ],
+  "vars": {
+    "KONTAKT_AN": "pauljaekel@gmail.com",
+    "KONTAKT_VON": "kontakt@paul-jaekel.de"
   }
 }

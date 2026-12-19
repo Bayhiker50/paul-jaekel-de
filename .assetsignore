@@ -2,3 +2,4 @@ wrangler.jsonc
 README.md
 .git
 .github
+worker.js
