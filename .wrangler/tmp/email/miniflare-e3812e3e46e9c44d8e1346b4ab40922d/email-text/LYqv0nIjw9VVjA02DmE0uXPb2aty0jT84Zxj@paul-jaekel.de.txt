@@ -1,0 +1,9 @@
+Neue Nachricht über das Kontaktformular auf paul-jaekel.de
+
+Anliegen: Erstgespräch
+Name: Test
+E-Mail: t@example.org
+
+Hallo, das ist ein Test.
+
+— Antworten geht direkt an t@example.org.
