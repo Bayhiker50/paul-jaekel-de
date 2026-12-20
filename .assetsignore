@@ -3,3 +3,7 @@ README.md
 .git
 .github
 worker.js
+.wrangler
+.gitignore
+issues
+tools
