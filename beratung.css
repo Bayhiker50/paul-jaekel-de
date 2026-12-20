@@ -193,11 +193,13 @@ footer.site .ki{display:block;margin-top:.9rem}
 /* A: Situationen */
 .sit{display:grid;grid-template-columns:repeat(3,1fr);gap:1.25rem}
 .sit-card{background:var(--bg);border:1px solid var(--line);border-radius:14px;padding:1.6rem;display:flex;flex-direction:column;box-shadow:0 10px 30px -18px rgba(15,59,37,.35)}
-.sit-card .zit{font-size:1.15rem;font-weight:600;line-height:1.4;margin:0 0 1rem;position:relative;padding-top:1.6rem}
-.sit-card .zit::before{content:"“";position:absolute;top:-1.2rem;left:-.2rem;font-size:4rem;color:var(--accent);font-family:Georgia,serif;line-height:1}
-.sit-card .ans{color:var(--muted);margin:0 0 1.2rem;flex:1}
+.sit-card .zit{font-size:1.15rem;font-weight:600;line-height:1.4;margin:0 0 1rem}
+.sit-card .qm{color:var(--accent);font-family:Georgia,serif;font-size:1.4em;line-height:0;vertical-align:-.08em}
+.sit-card .ans{color:var(--muted);margin:0 0 1.2rem}
 .sit-card .ans b{color:var(--fg);font-weight:600}
 .sit-card a{font-family:var(--mono);font-size:.8rem;color:var(--accent);text-decoration:none;border-top:1px solid var(--line);padding-top:.9rem}
 .card{scroll-margin-top:1.5rem}
 @media (prefers-color-scheme:dark){.sit-card{background:#121a16}}
 @media (max-width:860px){.sit{grid-template-columns:1fr}}
+/* Antworten und Links in allen Karten auf gleicher Höhe */
+@supports (grid-template-rows:subgrid){.sit{grid-template-rows:auto 1fr auto}.sit-card{display:grid;grid-template-rows:subgrid;grid-row:span 3;row-gap:0}@media (max-width:860px){.sit{grid-template-rows:none}}}
