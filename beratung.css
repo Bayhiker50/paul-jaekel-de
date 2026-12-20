@@ -186,3 +186,9 @@ footer.site .ki{display:block;margin-top:.9rem}
 .skip{position:absolute;left:1rem;top:-3rem;z-index:10;font-family:var(--mono);font-size:.85rem;background:var(--accent);color:var(--bg);padding:.4rem .8rem;border-radius:4px;text-decoration:none}
 .skip:focus{top:1rem}
 @media (max-width:860px){header.site nav{display:flex;flex-wrap:wrap;gap:.5rem 1rem;align-items:center}header.site nav a{margin:0}}
+/* Superheldin im Haltungs-Abschnitt (KI-generiert, erfundene Figur) */
+.k-held{position:absolute;right:1rem;top:-4rem;width:260px;height:auto;z-index:2;pointer-events:none;filter:drop-shadow(0 18px 24px rgba(0,0,0,.35))}
+.k-grid{position:relative;z-index:1}
+@media (max-width:1100px){.k-held{width:210px;right:0}}
+@media (max-width:860px){.k-held{position:static;display:block;width:170px;margin:1rem auto 0}}
+@media (max-width:1100px) and (min-width:861px){.kraft .k-title,.kraft .k-lead{max-width:calc(100% - 220px)}}
