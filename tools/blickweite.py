@@ -10,7 +10,7 @@ Das Skript
   1. schreibt newsletter/<start>.html (eigene Seite der Ausgabe),
   2. setzt die Ausgabe in newsletter/index.html als „Aktuelle Ausgabe“ ein und schiebt die bisherige
      aktuelle Ausgabe in die Liste „Frühere Ausgaben“,
-  3. trägt sie in newsletter/feed.xml und sitemap.xml ein und aktualisiert den Link auf der Startseite.
+  3. trägt sie in newsletter/feed.xml und sitemap.xml ein und aktualisiert den Link im Labor (labor/index.html).
 Es ist wiederholbar: Eine Ausgabe, die schon aktuell ist, wird nur neu geschrieben, nicht doppelt archiviert.
 
 JSON-Felder: start (JJJJ-MM-TT des Wochenbeginns, auch Dateiname), published (Samstag der Veröffentlichung),
@@ -180,14 +180,14 @@ def main(path):
         sm = sm.replace('  <url><loc>https://paul-jaekel.de/newsletter/20',
                         f'  <url><loc>https://paul-jaekel.de/newsletter/{s}</loc><lastmod>{pub}</lastmod></url>\n'
                         '  <url><loc>https://paul-jaekel.de/newsletter/20', 1)
-    sm = re.sub(r'(<url><loc>https://paul-jaekel\.de/</loc><lastmod>)[^<]*(</lastmod></url>)', rf"\g<1>{pub}\2", sm)
+    sm = re.sub(r'(<url><loc>https://paul-jaekel\.de/labor/</loc><lastmod>)[^<]*(</lastmod></url>)', rf"\g<1>{pub}\2", sm)
     open(sm_p, "w", encoding="utf-8").write(sm)
 
-    home_p = os.path.join(ROOT, "index.html")
+    home_p = os.path.join(ROOT, "labor", "index.html")
     home = open(home_p, encoding="utf-8").read()
-    home2 = re.sub(r'<a href="newsletter/\d{4}-\d\d-\d\d\.html">KI-Woche[^<]*</a>',
-                   f'<a href="newsletter/{s}.html">{e(d["week"])}</a>', home)
-    assert home2 != home or s in home, "Startseiten-Link nicht gefunden"
+    home2 = re.sub(r'<a href="\.\./newsletter/\d{4}-\d\d-\d\d\.html">KI-Woche[^<]*</a>',
+                   f'<a href="../newsletter/{s}.html">{e(d["week"])}</a>', home)
+    assert home2 != home or s in home, "Labor-Link auf aktuelle Ausgabe nicht gefunden"
     open(home_p, "w", encoding="utf-8").write(home2)
     print(f"OK: {s} ({n} Meldungen) veröffentlicht" + (f", {prev['start']} ins Archiv verschoben" if prev else ""))
 
