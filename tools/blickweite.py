@@ -89,6 +89,14 @@ def first_clause(text):
     return m.strip()
 
 
+def kurz(text, n=160):
+    """Kürzt Beschreibungen für Suchmaschinen auf höchstens n Zeichen."""
+    if len(text) <= n:
+        return text
+    cut = text[: n - 3]
+    return cut[: cut.rfind(" ")].rstrip(",;:") + " …"
+
+
 def main(path):
     with open(os.path.join(ROOT, path), encoding="utf-8") as f:
         d = json.load(f)
@@ -131,7 +139,7 @@ def main(path):
 
       <nav class="ausgaben-nav">{nav_prev}<a href="index.html">Alle Ausgaben</a></nav>
     </article>'''
-    page = (tpl.replace("{{TITLE}}", e(title)).replace("{{DESC}}", e(f"Blickweite, der Newsletter zu KI weltweit: {d['week']}. {d['intro']}"))
+    page = (tpl.replace("{{TITLE}}", e(title)).replace("{{DESC}}", e(kurz(f"Blickweite, der Newsletter zu KI weltweit: {d['week']}. {d['intro']}")))
             .replace("{{START}}", s).replace("{{ARTICLE}}", article))
     open(os.path.join(nl, f"{s}.html"), "w", encoding="utf-8").write(page)
 
