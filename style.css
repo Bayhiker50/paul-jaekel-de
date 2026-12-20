@@ -257,3 +257,13 @@ figure.breit figcaption { max-width: 680px; margin-left: auto; margin-right: aut
 .kform .check input { width: 20px; height: 20px; min-height: 20px; margin-top: 0.15rem; accent-color: var(--accent); flex: none; }
 .kform .btn { justify-self: start; cursor: pointer; font-size: 0.9rem; padding: 0.6rem 1.2rem; }
 .kform .hp { position: absolute; left: -9999px; width: 1px; height: 1px; overflow: hidden; }
+
+/* Einheitliches Menü (wie Startseite) */
+header.site nav { display: flex; flex-wrap: wrap; align-items: baseline; gap: 0.5rem 1.25rem; }
+header.site nav a { margin: 0; }
+nav a.cta { color: var(--accent); border: 1px solid var(--accent); padding: 0.2rem 0.65rem; border-radius: 4px; }
+nav a.cta:hover { background: var(--accent); color: var(--bg); }
+/* Kopf so breit wie auf der Startseite, damit das Menü überall an derselben Stelle steht */
+@media (min-width: 760px) {
+  .wrap > header.site { --kopf: min(1032px, calc(100vw - 4.5rem)); width: var(--kopf); margin-left: calc(50% - var(--kopf) / 2); }
+}
