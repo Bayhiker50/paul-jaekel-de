@@ -223,3 +223,19 @@ footer.site .ki{display:block;margin-top:.9rem}
 @media (max-width:1100px){.zf{width:206px;right:0}}
 @media (max-width:860px){.zf{position:static;display:block;width:195px;margin:0 auto 1.5rem}}
 @media (min-width:861px){.ausgangslage .intro{margin-bottom:3.2rem}}
+
+/* FAQ */
+.faq{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,2fr);gap:2.5rem;align-items:start}
+.faq-head{position:sticky;top:1.5rem}
+.faq-head p:last-child{color:var(--muted);font-size:.95rem}
+.faq-list{border-top:1px solid var(--line)}
+.faq-item{border-bottom:1px solid var(--line)}
+.faq-item summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:1rem;align-items:baseline;padding:1.05rem 0;font-weight:600;font-size:1.05rem}
+.faq-item summary::-webkit-details-marker{display:none}
+.faq-item summary::after{content:"+";font-family:var(--mono);color:var(--accent);font-size:1.3rem;line-height:1;transition:transform .2s}
+.faq-item[open] summary::after{transform:rotate(45deg)}
+.faq-item summary:hover{color:var(--accent)}
+.faq-item summary:focus-visible{outline:2px solid var(--accent);outline-offset:3px}
+.faq-item p{margin:0 0 1.2rem;color:var(--muted);max-width:44em}
+@media (max-width:860px){.faq{grid-template-columns:1fr;gap:1rem}.faq-head{position:static}}
+@media (prefers-reduced-motion:reduce){.faq-item summary::after{transition:none}}
