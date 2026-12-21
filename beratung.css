@@ -187,7 +187,20 @@ footer.site .ki{display:block;margin-top:.9rem}
 .k-held{position:absolute;right:1rem;top:-4rem;width:260px;height:auto;z-index:2;pointer-events:none;filter:drop-shadow(0 18px 24px rgba(0,0,0,.35))}
 .k-grid{position:relative;z-index:1}
 @media (max-width:1100px){.k-held{width:210px;right:0}}
-@media (max-width:860px){.k-held{position:static;display:block;width:170px;margin:1rem auto 0}}
+/* Handy: Heldin groß oben mit Strahlenkranz, Formel zentriert darunter */
+@media (max-width:860px){
+ .kraft{padding:3.5rem 0 4.5rem}
+ .kraft .wide{display:flex;flex-direction:column;z-index:1}
+ .kraft .k-held{order:1;position:relative;right:auto;top:auto;display:block;width:62vw;max-width:250px;margin:0 auto -.5rem;filter:drop-shadow(0 16px 20px rgba(0,0,0,.4))}
+ .kraft .k-eyebrow{order:2;text-align:center;margin-top:.4rem}
+ .kraft .k-title{order:3;text-align:center;font-size:clamp(1.9rem,8.6vw,2.6rem);line-height:1.2}
+ .kraft .k-title .z{display:block}
+ .kraft .k-title .z3 em{display:inline-block;margin-top:.2rem;transform:rotate(-2deg);box-shadow:0 10px 30px -6px rgba(74,222,128,.7)}
+ .kraft .k-lead{order:4;text-align:center;font-size:1.08rem}
+ .kraft .k-grid{order:5}
+ .kraft .k-note{order:6}
+ .kraft::after{content:"";position:absolute;left:50%;top:1.5rem;width:330px;height:330px;transform:translateX(-50%);background:radial-gradient(circle,rgba(134,239,172,.45) 0,rgba(74,222,128,.18) 35%,transparent 68%),repeating-conic-gradient(from 0deg,rgba(134,239,172,.16) 0 4deg,transparent 4deg 18deg);-webkit-mask:radial-gradient(circle,#000 30%,transparent 70%);mask:radial-gradient(circle,#000 30%,transparent 70%);pointer-events:none}
+}
 @media (max-width:1100px) and (min-width:861px){.kraft .k-title,.kraft .k-lead{max-width:calc(100% - 220px)}}
 
 /* A: Situationen */
@@ -207,6 +220,6 @@ footer.site .ki{display:block;margin-top:.9rem}
 .ausgangslage .wide{position:relative}
 .zf{position:absolute;right:calc(1rem - 10px);top:calc(-5rem - 10px);width:255px;height:auto;z-index:2;pointer-events:none}
 .sit{position:relative;z-index:1}
-@media (max-width:1100px){.zf{width:206px;right:-8px}}
+@media (max-width:1100px){.zf{width:206px;right:0}}
 @media (max-width:860px){.zf{position:static;display:block;width:195px;margin:0 auto 1.5rem}}
 @media (min-width:861px){.ausgangslage .intro{margin-bottom:3.2rem}}
