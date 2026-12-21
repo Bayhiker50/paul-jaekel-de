@@ -51,11 +51,13 @@ function mime({ from, to, replyTo, subject, text, html }) {
 }
 
 const weiter = (url, ziel) => Response.redirect(new URL(ziel, url).toString(), 303);
+// Fehlerseite mit kurzem Grund, damit sich Probleme ohne Dashboard erkennen lassen.
+const fehler = (url, grund) => weiter(url, "/kontakt/fehler?grund=" + encodeURIComponent(String(grund).slice(0, 200)));
 
 async function senden(request, env) {
   const url = new URL(request.url);
   let form;
-  try { form = await request.formData(); } catch { return weiter(url, "/kontakt/fehler"); }
+  try { form = await request.formData(); } catch { return fehler(url, "formular-unlesbar"); }
 
   // Spam-Schutz ohne fremde Dienste: verstecktes Feld muss leer bleiben, Formular nicht schneller als 3 s ausgefüllt.
   if (clean(form.get("website"), 100)) return weiter(url, "/kontakt/danke");
@@ -72,8 +74,9 @@ async function senden(request, env) {
   };
   if (!ANLIEGEN.includes(d.anliegen)) d.anliegen = "Sonstiges";
   if (!d.name || !isMail(d.email) || d.nachricht.length < 10 || form.get("einwilligung") !== "ja") {
-    console.warn("Formular unvollständig", { name: !!d.name, email: isMail(d.email), laenge: d.nachricht.length, einwilligung: form.get("einwilligung") });
-    return weiter(url, "/kontakt/fehler");
+    const fehlt = [!d.name && "name", !isMail(d.email) && "email", d.nachricht.length < 10 && "nachricht", form.get("einwilligung") !== "ja" && "einwilligung"].filter(Boolean);
+    console.warn("Formular unvollständig", fehlt);
+    return fehler(url, "eingabe: " + fehlt.join(", "));
   }
 
   const text =
@@ -98,7 +101,7 @@ async function senden(request, env) {
     await env.EMAIL.send(new EmailMessage(env.KONTAKT_VON, env.KONTAKT_AN, roh));
   } catch (e) {
     console.error("Mailversand fehlgeschlagen", e);
-    return weiter(url, "/kontakt/fehler");
+    return fehler(url, "versand: " + (e && e.message ? e.message : String(e)));
   }
   return weiter(url, "/kontakt/danke");
 }
@@ -109,6 +112,13 @@ export default {
     if (url.pathname === "/kontakt/senden") {
       if (request.method !== "POST") return weiter(url, "/kontakt/");
       return senden(request, env);
+    }
+    if (url.pathname.startsWith("/kontakt/fehler") && url.searchParams.has("grund")) {
+      const seite = await env.ASSETS.fetch(new Request(new URL("/kontakt/fehler", url), request));
+      const grund = url.searchParams.get("grund").slice(0, 200);
+      return new HTMLRewriter()
+        .on("main", { element(el) { el.append(`<p class="meta">Technischer Grund: <code>${esc(grund)}</code></p>`, { html: true }); } })
+        .transform(seite);
     }
     return env.ASSETS.fetch(request);
   },
