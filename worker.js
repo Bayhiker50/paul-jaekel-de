@@ -98,6 +98,13 @@ async function senden(request, env) {
       text,
       html,
     });
+    // Doppelte Absendung (zweimal getippt, Browser wiederholt die Anfrage) nur einmal verschicken:
+    // gleiche Nachricht innerhalb von 2 Minuten wird über den Cache erkannt.
+    const hash = await crypto.subtle.digest("SHA-256", new TextEncoder().encode(`${d.email}\n${d.anliegen}\n${d.nachricht}`));
+    const schluessel = new Request(new URL("/kontakt/_gesendet/" + [...new Uint8Array(hash)].map((b) => b.toString(16).padStart(2, "0")).join(""), url));
+    const cache = caches.default;
+    if (await cache.match(schluessel)) return weiter(url, "/kontakt/danke");
+    await cache.put(schluessel, new Response("1", { headers: { "Cache-Control": "max-age=120" } }));
     await env.EMAIL.send(new EmailMessage(env.KONTAKT_VON, env.KONTAKT_AN, roh));
   } catch (e) {
     console.error("Mailversand fehlgeschlagen", e);
