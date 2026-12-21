@@ -2,6 +2,8 @@
 // Nimmt POST /kontakt/senden entgegen und schickt die Nachricht per Cloudflare-Mail an Paul.
 // Alle anderen Anfragen liefern die statischen Dateien aus.
 
+import { EmailMessage } from "cloudflare:email";
+
 const MAX = { name: 200, email: 200, firma: 200, anliegen: 100, nachricht: 5000 };
 const ANLIEGEN = ["Erstgespräch", "Workshop", "Vortrag", "Frage zu einem Beitrag", "Sonstiges"];
 
@@ -11,6 +13,43 @@ function clean(v, max) {
 const oneLine = (s) => s.replace(/[\r\n]+/g, " ");
 const isMail = (s) => /^[^\s@<>"]+@[^\s@<>"]+\.[^\s@<>"]+$/.test(s);
 const esc = (s) => s.replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" }[c]));
+// UTF-8 → Base64 (für Betreff und Mailteile), Zeilen à 76 Zeichen
+function b64(str) {
+  const bytes = new TextEncoder().encode(str);
+  let bin = "";
+  for (const b of bytes) bin += String.fromCharCode(b);
+  return btoa(bin).replace(/.{1,76}/g, "$&\r\n").trimEnd();
+}
+const kopf = (s) => `=?UTF-8?B?${b64(s).replace(/\r\n/g, "")}?=`;
+
+// Baut die Mail als MIME-Text (Text- und HTML-Fassung), wie es das send_email-Binding erwartet.
+function mime({ from, to, replyTo, subject, text, html }) {
+  const grenze = "grenze-" + crypto.randomUUID();
+  return [
+    `From: "Kontaktformular paul-jaekel.de" <${from}>`,
+    `To: <${to}>`,
+    `Reply-To: <${replyTo}>`,
+    `Subject: ${kopf(subject)}`,
+    `Date: ${new Date().toUTCString()}`,
+    `Message-ID: <${crypto.randomUUID()}@paul-jaekel.de>`,
+    "MIME-Version: 1.0",
+    `Content-Type: multipart/alternative; boundary="${grenze}"`,
+    "",
+    `--${grenze}`,
+    "Content-Type: text/plain; charset=UTF-8",
+    "Content-Transfer-Encoding: base64",
+    "",
+    b64(text),
+    `--${grenze}`,
+    "Content-Type: text/html; charset=UTF-8",
+    "Content-Transfer-Encoding: base64",
+    "",
+    b64(html),
+    `--${grenze}--`,
+    "",
+  ].join("\r\n");
+}
+
 const weiter = (url, ziel) => Response.redirect(new URL(ziel, url).toString(), 303);
 
 async function senden(request, env) {
@@ -33,6 +72,7 @@ async function senden(request, env) {
   };
   if (!ANLIEGEN.includes(d.anliegen)) d.anliegen = "Sonstiges";
   if (!d.name || !isMail(d.email) || d.nachricht.length < 10 || form.get("einwilligung") !== "ja") {
+    console.warn("Formular unvollständig", { name: !!d.name, email: isMail(d.email), laenge: d.nachricht.length, einwilligung: form.get("einwilligung") });
     return weiter(url, "/kontakt/fehler");
   }
 
@@ -47,14 +87,15 @@ async function senden(request, env) {
     `</p><p style="white-space:pre-wrap">${esc(d.nachricht)}</p>`;
 
   try {
-    await env.EMAIL.send({
-      to: env.KONTAKT_AN,
+    const roh = mime({
       from: env.KONTAKT_VON,
+      to: env.KONTAKT_AN,
       replyTo: d.email,
       subject: `Kontakt: ${d.anliegen} von ${d.name}`,
       text,
       html,
     });
+    await env.EMAIL.send(new EmailMessage(env.KONTAKT_VON, env.KONTAKT_AN, roh));
   } catch (e) {
     console.error("Mailversand fehlgeschlagen", e);
     return weiter(url, "/kontakt/fehler");

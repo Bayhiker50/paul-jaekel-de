@@ -14,6 +14,8 @@
     "html_handling": "auto-trailing-slash",
     "run_worker_first": ["/kontakt/senden"]
   },
+  // observability: Fehlermeldungen des Workers im Cloudflare-Dashboard (Workers → Logs) lesbar.
+  "observability": { "enabled": true },
   "send_email": [
     { "name": "EMAIL", "destination_address": "pauljaekel@gmail.com" }
   ],
