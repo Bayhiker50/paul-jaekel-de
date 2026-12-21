@@ -1,5 +1,7 @@
 // Einstellungen für Cloudflare (Worker mit statischen Dateien und Kontaktformular).
 // not_found_handling: Bei unbekannten Adressen wird 404.html angezeigt.
+// run_worker_first: Das Formular-Ziel muss immer zuerst beim Worker landen, sonst antwortet die
+// Dateiauslieferung bei Browser-Aufrufen mit 405 und leerer Antwort (Safari bot dann einen Download an).
 // send_email: Versand des Kontaktformulars an Pauls Postfach (Adresse muss in Cloudflare Email Routing bestätigt sein).
 {
   "name": "paul-jaekel-de",
@@ -9,7 +11,8 @@
     "directory": ".",
     "binding": "ASSETS",
     "not_found_handling": "404-page",
-    "html_handling": "auto-trailing-slash"
+    "html_handling": "auto-trailing-slash",
+    "run_worker_first": ["/kontakt/senden"]
   },
   "send_email": [
     { "name": "EMAIL", "destination_address": "pauljaekel@gmail.com" }
